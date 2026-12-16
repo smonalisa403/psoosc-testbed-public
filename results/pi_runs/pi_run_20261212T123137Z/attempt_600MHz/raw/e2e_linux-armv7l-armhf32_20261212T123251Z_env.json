@@ -1,0 +1,457 @@
+{
+  "timestamp_utc": "2026-12-12T12:58:25+00:00",
+  "cpu_model": "Raspberry Pi 4 Model B Rev 1.2",
+  "cores_logical": 4,
+  "cores_physical": 4,
+  "ram_bytes": 3976183808,
+  "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+  "system": "Linux",
+  "kernel": "6.6.51+rpt-rpi-v8",
+  "machine": "aarch64",
+  "python": "3.11.2",
+  "python_implementation": "CPython",
+  "platform_bits": {
+    "python_bits": 32,
+    "kernel_machine": "aarch64",
+    "kernel_bits": 64,
+    "kernel_release": "6.6.51+rpt-rpi-v8",
+    "userland_arch": "armhf"
+  },
+  "host_label_rule": "linux-armv7l-armhf32",
+  "wifi": {
+    "iface": "wlan0",
+    "connected": true,
+    "freq": "5180",
+    "signal": "-20 dBm",
+    "rx_bitrate": "325.0 MBit/s",
+    "tx_bitrate": "433.3 MBit/s",
+    "freq_mhz": 5180,
+    "band": "5GHz",
+    "channel": 36,
+    "channel_info": "channel 36 (5180 MHz), width: 80 MHz, center1: 5210 MHz",
+    "power_save": "off"
+  },
+  "libraries": {
+    "pycryptodome": "4.7.0",
+    "gmpy2": "2.1.2",
+    "numpy": "2.4.6",
+    "psoosc": null
+  },
+  "library_details": {
+    "gmpy2": {
+      "distribution": "gmpy2",
+      "pinned": "2.3.2",
+      "version": "2.1.2",
+      "file": "/usr/lib/python3/dist-packages/gmpy2/__init__.py",
+      "source": "debian-apt",
+      "module_version": "2.1.2",
+      "mp_version": "GMP 6.2.1",
+      "mpfr_version": "MPFR 4.2.0",
+      "mpc_version": "MPC 1.3.1",
+      "differs_from_pin": true
+    },
+    "pycryptodome": {
+      "distribution": "pycryptodome",
+      "pinned": "4.7.0",
+      "version": "4.7.0",
+      "file": "/home/user/ps-oosc-pi/.venv/lib/python3.11/site-packages/Crypto/__init__.py",
+      "source": "pip",
+      "differs_from_pin": false
+    },
+    "numpy": {
+      "distribution": "numpy",
+      "pinned": "2.4.6",
+      "version": "2.4.6",
+      "file": "/home/user/ps-oosc-pi/.venv/lib/python3.11/site-packages/numpy/__init__.py",
+      "source": "pip",
+      "differs_from_pin": false
+    }
+  },
+  "git": {
+    "commit": "bece08ba5edd82462b2dccfb59295d53afaab598",
+    "dirty": false,
+    "source": "BUNDLE_INFO.json",
+    "bundle_created_utc": "2026-12-12T12:22:50+00:00"
+  },
+  "cpufreq": {
+    "governor": "performance",
+    "cur_khz": "600000",
+    "min_khz": "600000",
+    "max_khz": "600000"
+  },
+  "power": {
+    "vcgencmd_arm_clock": "frequency(48)=600169920",
+    "vcgencmd_throttled": "throttled=0xe0000",
+    "vcgencmd_temp": "temp=64.7'C"
+  },
+  "args": {
+    "quick": false,
+    "host": "linux-armv7l-armhf32",
+    "out": "/home/user/ps-oosc-pi/results/pi_run_20261212T123137Z/attempt_600MHz/raw",
+    "require_ac": true,
+    "only": null,
+    "server": "192.168.0.102",
+    "port": 5555,
+    "rta_port": 5556,
+    "modes": [
+      "faithful",
+      "optimized"
+    ],
+    "n_b2b": null,
+    "n_idle": null,
+    "idle_ms": 500,
+    "link": "wifi-5GHz",
+    "timeout_s": 10.0,
+    "max_timeouts": 100
+  },
+  "bench": "e2e",
+  "host_label": "linux-armv7l-armhf32",
+  "quick": false,
+  "methodology": {
+    "timer": "time.perf_counter_ns",
+    "gc_disabled_in_timed_loops": true,
+    "warmup": "varies",
+    "runs": "varies",
+    "iters": "varies",
+    "iterations_per_row": [
+      {
+        "name": "Total",
+        "mode": "faithful",
+        "scenario": "b2b",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "OnSign",
+        "mode": "faithful",
+        "scenario": "b2b",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "Encode",
+        "mode": "faithful",
+        "scenario": "b2b",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "Network",
+        "mode": "faithful",
+        "scenario": "b2b",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "RSU",
+        "mode": "faithful",
+        "scenario": "b2b",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "Total",
+        "mode": "faithful",
+        "scenario": "idle",
+        "warmup": 100,
+        "runs": 1,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "OnSign",
+        "mode": "faithful",
+        "scenario": "idle",
+        "warmup": 100,
+        "runs": 1,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "Encode",
+        "mode": "faithful",
+        "scenario": "idle",
+        "warmup": 100,
+        "runs": 1,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "Network",
+        "mode": "faithful",
+        "scenario": "idle",
+        "warmup": 100,
+        "runs": 1,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "RSU",
+        "mode": "faithful",
+        "scenario": "idle",
+        "warmup": 100,
+        "runs": 1,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "Total",
+        "mode": "optimized",
+        "scenario": "b2b",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "OnSign",
+        "mode": "optimized",
+        "scenario": "b2b",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "Encode",
+        "mode": "optimized",
+        "scenario": "b2b",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "Network",
+        "mode": "optimized",
+        "scenario": "b2b",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "RSU",
+        "mode": "optimized",
+        "scenario": "b2b",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "Total",
+        "mode": "optimized",
+        "scenario": "idle",
+        "warmup": 100,
+        "runs": 1,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "OnSign",
+        "mode": "optimized",
+        "scenario": "idle",
+        "warmup": 100,
+        "runs": 1,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "Encode",
+        "mode": "optimized",
+        "scenario": "idle",
+        "warmup": 100,
+        "runs": 1,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "Network",
+        "mode": "optimized",
+        "scenario": "idle",
+        "warmup": 100,
+        "runs": 1,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "RSU",
+        "mode": "optimized",
+        "scenario": "idle",
+        "warmup": 100,
+        "runs": 1,
+        "iters": 1000,
+        "inner": 1
+      }
+    ]
+  },
+  "timer_overhead_ns": 2296.0,
+  "started_utc": "2026-12-12T12:32:51+00:00",
+  "throttled_before": "throttled=0xe0000",
+  "throttled_after": "throttled=0xe0000",
+  "csv": "e2e_linux-armv7l-armhf32_20261212T123251Z.csv",
+  "only": null,
+  "require_ac": true,
+  "power_remeasured": [],
+  "power_wait_s": 0.0,
+  "e2e": {
+    "server": "192.168.0.102",
+    "port": 5555,
+    "link": "wifi-5GHz",
+    "n_b2b": 5000,
+    "n_idle": 1000,
+    "idle_ms": 500,
+    "msg_len": 100,
+    "ciphertext_bytes": 189,
+    "frame_overhead_bytes": 5,
+    "per_mode": {
+      "faithful": {
+        "clock_offset_ms": 6.0,
+        "hello_rtt_ms": 18,
+        "ID_rsu": "181002f1ee5914d5c96fd4870cb90a1c",
+        "pool_fill_s": 124.72,
+        "verdicts": {
+          "warmup": {
+            "accept": 100
+          },
+          "b2b": {
+            "accept": 5000
+          },
+          "idle": {
+            "accept": 1000
+          }
+        },
+        "timed_out_indexes": {
+          "b2b": [],
+          "idle": []
+        },
+        "reconnects": 0
+      },
+      "optimized": {
+        "clock_offset_ms": -6.5,
+        "hello_rtt_ms": 9,
+        "ID_rsu": "9f6245b568d95a5e53f90aec191e8a59",
+        "pool_fill_s": 67.1,
+        "verdicts": {
+          "warmup": {
+            "accept": 100
+          },
+          "b2b": {
+            "accept": 5000
+          },
+          "idle": {
+            "accept": 999,
+            "stale": 1
+          }
+        },
+        "timed_out_indexes": {
+          "b2b": [],
+          "idle": []
+        },
+        "reconnects": 0
+      }
+    },
+    "problems": []
+  },
+  "server": {
+    "env": {
+      "timestamp_utc": "2026-12-12T12:58:21+00:00",
+      "cpu_model": "Apple M2",
+      "cores_logical": 8,
+      "cores_physical": 8,
+      "ram_bytes": 8589934592,
+      "os": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+      "system": "Darwin",
+      "kernel": "24.6.0",
+      "machine": "arm64",
+      "python": "3.13.3",
+      "python_implementation": "CPython",
+      "platform_bits": {
+        "python_bits": 64,
+        "kernel_machine": "arm64",
+        "kernel_bits": 64,
+        "kernel_release": "24.6.0"
+      },
+      "host_label_rule": "darwin-arm64",
+      "wifi": null,
+      "libraries": {
+        "pycryptodome": "4.7.0",
+        "gmpy2": "2.3.2",
+        "numpy": "2.4.6",
+        "psoosc": "0.1.0"
+      },
+      "library_details": {
+        "gmpy2": {
+          "distribution": "gmpy2",
+          "pinned": "2.3.2",
+          "version": "2.3.2",
+          "file": "/Users/user/Documents/ps-oosc-testbed/.venv/lib/python3.13/site-packages/gmpy2/__init__.py",
+          "source": "pip",
+          "module_version": "2.3.2",
+          "mp_version": "GMP 6.3.0",
+          "mpfr_version": "MPFR 4.2.2",
+          "mpc_version": "MPC 1.4.1",
+          "differs_from_pin": false
+        },
+        "pycryptodome": {
+          "distribution": "pycryptodome",
+          "pinned": "4.7.0",
+          "version": "4.7.0",
+          "file": "/Users/user/Documents/ps-oosc-testbed/.venv/lib/python3.13/site-packages/Crypto/__init__.py",
+          "source": "pip",
+          "differs_from_pin": false
+        },
+        "numpy": {
+          "distribution": "numpy",
+          "pinned": "2.4.6",
+          "version": "2.4.6",
+          "file": "/Users/user/Documents/ps-oosc-testbed/.venv/lib/python3.13/site-packages/numpy/__init__.py",
+          "source": "pip",
+          "differs_from_pin": false
+        }
+      },
+      "git": {
+        "commit": "bece08ba5edd82462b2dccfb59295d53afaab598",
+        "dirty": false
+      },
+      "cpufreq": {},
+      "power": {
+        "source": "AC Power",
+        "low_power_mode": "0"
+      },
+      "args": {
+        "role": "mac_servers",
+        "msg_len": 100,
+        "delta_T_ms": 2000,
+        "rsu_port": 5555,
+        "rta_port": 5556
+      }
+    },
+    "started": "2026-12-12T17:59:58+05:30",
+    "on_ac_power": true,
+    "power_events_since_start": [],
+    "verdicts": {
+      "accept": 12199,
+      "stale": 1
+    },
+    "rta_operations": {
+      "RG2": 2,
+      "Register": 2
+    },
+    "errors": 0,
+    "connections": 12,
+    "setup_ns": 38279375,
+    "ledger_height": 4
+  }
+}

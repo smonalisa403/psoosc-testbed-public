@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "psoosc"
+version = "0.1.0"
+description = "Testbed implementation of PS-OOSC (Physically Secure Offline-Online Signcryption for IoV)"
+license = "MIT"
+requires-python = ">=3.11"
+# Exact pins: all have binary wheels for macOS arm64/x86-64 and Linux aarch64 (Raspberry Pi OS 64-bit).
+# numpy 2.4.6: cp311-cp313 wheels on both (M3: biometric projection, noise, Chien search).
+dependencies = [
+    "pycryptodome==4.7.0",
+    "gmpy2==2.3.2",
+    "numpy==2.4.6",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+# analysis/make_figures.py (PDF figures)
+analysis = ["matplotlib==3.11.2", "PyYAML==6.0.4"]
+# bench/bench_baseline_prims.py (M6): BLS12-381 pairing for pricing the compared schemes.
+# Same library and version as the B-FAIL testbed; wheels: macOS arm64 (PyPI), linux_armv7l cp311 (piwheels).
+baselines = [
+    "py_arkworks_bls12381==0.5.0",
+]
+
+[tool.setuptools]
+packages = ["psoosc"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+pythonpath = ["."]

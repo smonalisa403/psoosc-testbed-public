@@ -1,0 +1,25 @@
+# Laptop (RTA + RSU, analysis): exact pins, as used for the published results (Python 3.13.3, macOS arm64).
+# The Raspberry Pi uses requirements-pi.txt (gmpy2 from Debian's python3-gmpy2 on 32-bit armhf).
+# core
+pycryptodome==4.7.0
+gmpy2==2.3.2
+numpy==2.4.6
+# tests
+pytest==9.2.0
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+Pygments==2.21.0
+# analysis (tables, figures, baselines/opcounts.yaml)
+matplotlib==3.11.2
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+PyYAML==6.0.4
+tzdata==2026.6
+# baselines (bench_baseline_prims: BLS12-381 pairing)
+py_arkworks_bls12381==0.5.0

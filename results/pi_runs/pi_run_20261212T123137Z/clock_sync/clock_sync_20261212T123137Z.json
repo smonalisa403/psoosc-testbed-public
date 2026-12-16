@@ -1,0 +1,427 @@
+{
+  "timestamp_utc": "2026-12-12T12:31:34+00:00",
+  "server": "192.168.0.102",
+  "port": 5556,
+  "method": "best-of-N round trip (Cristian), TIME request",
+  "set_clock": true,
+  "before": {
+    "offset_ms": -10.772854,
+    "rtt_ms": 5.37591,
+    "uncertainty_ms": 2.687955,
+    "n": 50,
+    "samples": [
+      {
+        "rtt_ns": 16538191,
+        "offset_ns": -5051383
+      },
+      {
+        "rtt_ns": 6489962,
+        "offset_ns": -10223800
+      },
+      {
+        "rtt_ns": 6668276,
+        "offset_ns": -10221333
+      },
+      {
+        "rtt_ns": 6496777,
+        "offset_ns": -10331792
+      },
+      {
+        "rtt_ns": 6530221,
+        "offset_ns": -10157038
+      },
+      {
+        "rtt_ns": 6630036,
+        "offset_ns": -10083637
+      },
+      {
+        "rtt_ns": 6626961,
+        "offset_ns": -10299975
+      },
+      {
+        "rtt_ns": 6663758,
+        "offset_ns": -10230971
+      },
+      {
+        "rtt_ns": 6519851,
+        "offset_ns": -10237022
+      },
+      {
+        "rtt_ns": 7056682,
+        "offset_ns": -10506722
+      },
+      {
+        "rtt_ns": 6380369,
+        "offset_ns": -10503958
+      },
+      {
+        "rtt_ns": 6209833,
+        "offset_ns": -10379973
+      },
+      {
+        "rtt_ns": 6624683,
+        "offset_ns": -10114905
+      },
+      {
+        "rtt_ns": 6973256,
+        "offset_ns": -10301790
+      },
+      {
+        "rtt_ns": 6319203,
+        "offset_ns": -10402137
+      },
+      {
+        "rtt_ns": 7108052,
+        "offset_ns": -10500791
+      },
+      {
+        "rtt_ns": 5962760,
+        "offset_ns": -10474796
+      },
+      {
+        "rtt_ns": 7018275,
+        "offset_ns": -10166209
+      },
+      {
+        "rtt_ns": 5979408,
+        "offset_ns": -10231261
+      },
+      {
+        "rtt_ns": 6933813,
+        "offset_ns": -9992933
+      },
+      {
+        "rtt_ns": 6547943,
+        "offset_ns": -10228355
+      },
+      {
+        "rtt_ns": 7063886,
+        "offset_ns": -10344888
+      },
+      {
+        "rtt_ns": 6121445,
+        "offset_ns": -10414022
+      },
+      {
+        "rtt_ns": 6561018,
+        "offset_ns": -10171186
+      },
+      {
+        "rtt_ns": 6570147,
+        "offset_ns": -10154571
+      },
+      {
+        "rtt_ns": 6741054,
+        "offset_ns": -10233937
+      },
+      {
+        "rtt_ns": 7659440,
+        "offset_ns": -10864413
+      },
+      {
+        "rtt_ns": 5375910,
+        "offset_ns": -10772854
+      },
+      {
+        "rtt_ns": 6632721,
+        "offset_ns": -10149323
+      },
+      {
+        "rtt_ns": 6675035,
+        "offset_ns": -10149745
+      },
+      {
+        "rtt_ns": 6550999,
+        "offset_ns": -10228658
+      },
+      {
+        "rtt_ns": 6720757,
+        "offset_ns": -10201413
+      },
+      {
+        "rtt_ns": 6491591,
+        "offset_ns": -10209946
+      },
+      {
+        "rtt_ns": 6700869,
+        "offset_ns": -10148368
+      },
+      {
+        "rtt_ns": 6540202,
+        "offset_ns": -10227133
+      },
+      {
+        "rtt_ns": 6740980,
+        "offset_ns": -10234712
+      },
+      {
+        "rtt_ns": 6878590,
+        "offset_ns": -10496504
+      },
+      {
+        "rtt_ns": 6103649,
+        "offset_ns": -10373185
+      },
+      {
+        "rtt_ns": 6617091,
+        "offset_ns": -10149487
+      },
+      {
+        "rtt_ns": 6465369,
+        "offset_ns": -10254743
+      },
+      {
+        "rtt_ns": 6910831,
+        "offset_ns": -10179331
+      },
+      {
+        "rtt_ns": 6646683,
+        "offset_ns": -10476447
+      },
+      {
+        "rtt_ns": 6185055,
+        "offset_ns": -10375490
+      },
+      {
+        "rtt_ns": 6838109,
+        "offset_ns": -10032449
+      },
+      {
+        "rtt_ns": 7059608,
+        "offset_ns": -10443445
+      },
+      {
+        "rtt_ns": 6078926,
+        "offset_ns": -10410459
+      },
+      {
+        "rtt_ns": 6712351,
+        "offset_ns": -10321900
+      },
+      {
+        "rtt_ns": 6526573,
+        "offset_ns": -10199590
+      },
+      {
+        "rtt_ns": 6588684,
+        "offset_ns": -10182004
+      },
+      {
+        "rtt_ns": 7112552,
+        "offset_ns": -10558851
+      }
+    ]
+  },
+  "timedatectl_set_ntp_false": 0,
+  "applied_offset_ms": -12.29794,
+  "after": {
+    "offset_ms": 1.477439,
+    "rtt_ms": 5.424909,
+    "uncertainty_ms": 2.7124545,
+    "n": 50,
+    "samples": [
+      {
+        "rtt_ns": 16817394,
+        "offset_ns": 6585946
+      },
+      {
+        "rtt_ns": 5881186,
+        "offset_ns": 1637705
+      },
+      {
+        "rtt_ns": 7129571,
+        "offset_ns": 1980580
+      },
+      {
+        "rtt_ns": 6454702,
+        "offset_ns": 1583695
+      },
+      {
+        "rtt_ns": 6259685,
+        "offset_ns": 1822495
+      },
+      {
+        "rtt_ns": 7007479,
+        "offset_ns": 1806295
+      },
+      {
+        "rtt_ns": 6747257,
+        "offset_ns": 1559180
+      },
+      {
+        "rtt_ns": 5935537,
+        "offset_ns": 1798109
+      },
+      {
+        "rtt_ns": 7202663,
+        "offset_ns": 1783335
+      },
+      {
+        "rtt_ns": 6449962,
+        "offset_ns": 1456089
+      },
+      {
+        "rtt_ns": 6114593,
+        "offset_ns": 1919176
+      },
+      {
+        "rtt_ns": 6507795,
+        "offset_ns": 2091383
+      },
+      {
+        "rtt_ns": 7372589,
+        "offset_ns": 1905462
+      },
+      {
+        "rtt_ns": 6506850,
+        "offset_ns": 1595346
+      },
+      {
+        "rtt_ns": 6175592,
+        "offset_ns": 1840340
+      },
+      {
+        "rtt_ns": 7110960,
+        "offset_ns": 1705094
+      },
+      {
+        "rtt_ns": 6565369,
+        "offset_ns": 1471831
+      },
+      {
+        "rtt_ns": 6541221,
+        "offset_ns": 1582344
+      },
+      {
+        "rtt_ns": 6047815,
+        "offset_ns": 1780523
+      },
+      {
+        "rtt_ns": 7198664,
+        "offset_ns": 1797480
+      },
+      {
+        "rtt_ns": 6084148,
+        "offset_ns": 1645493
+      },
+      {
+        "rtt_ns": 6507814,
+        "offset_ns": 2070580
+      },
+      {
+        "rtt_ns": 6679610,
+        "offset_ns": 1930806
+      },
+      {
+        "rtt_ns": 6462462,
+        "offset_ns": 2044671
+      },
+      {
+        "rtt_ns": 7089701,
+        "offset_ns": 1901250
+      },
+      {
+        "rtt_ns": 6900905,
+        "offset_ns": 1753625
+      },
+      {
+        "rtt_ns": 6232334,
+        "offset_ns": 1391851
+      },
+      {
+        "rtt_ns": 6660887,
+        "offset_ns": 1667068
+      },
+      {
+        "rtt_ns": 6070926,
+        "offset_ns": 1851265
+      },
+      {
+        "rtt_ns": 6532925,
+        "offset_ns": 2120204
+      },
+      {
+        "rtt_ns": 6812794,
+        "offset_ns": 2158819
+      },
+      {
+        "rtt_ns": 7034646,
+        "offset_ns": 1808481
+      },
+      {
+        "rtt_ns": 5952889,
+        "offset_ns": 1848911
+      },
+      {
+        "rtt_ns": 7261867,
+        "offset_ns": 1976360
+      },
+      {
+        "rtt_ns": 6612257,
+        "offset_ns": 1600235
+      },
+      {
+        "rtt_ns": 6643499,
+        "offset_ns": 1672776
+      },
+      {
+        "rtt_ns": 6091796,
+        "offset_ns": 1816177
+      },
+      {
+        "rtt_ns": 7049331,
+        "offset_ns": 1814033
+      },
+      {
+        "rtt_ns": 6841183,
+        "offset_ns": 1535918
+      },
+      {
+        "rtt_ns": 6156056,
+        "offset_ns": 1433310
+      },
+      {
+        "rtt_ns": 6218926,
+        "offset_ns": 1859942
+      },
+      {
+        "rtt_ns": 6811794,
+        "offset_ns": 1956650
+      },
+      {
+        "rtt_ns": 6770998,
+        "offset_ns": 1748488
+      },
+      {
+        "rtt_ns": 6350740,
+        "offset_ns": 1637982
+      },
+      {
+        "rtt_ns": 6235722,
+        "offset_ns": 1867171
+      },
+      {
+        "rtt_ns": 7525033,
+        "offset_ns": 1586843
+      },
+      {
+        "rtt_ns": 5424909,
+        "offset_ns": 1477439
+      },
+      {
+        "rtt_ns": 6686776,
+        "offset_ns": 2126811
+      },
+      {
+        "rtt_ns": 7051164,
+        "offset_ns": 1799279
+      },
+      {
+        "rtt_ns": 6490221,
+        "offset_ns": 1531395
+      }
+    ]
+  },
+  "offset_after_ms": 1.477439,
+  "ok": true
+}

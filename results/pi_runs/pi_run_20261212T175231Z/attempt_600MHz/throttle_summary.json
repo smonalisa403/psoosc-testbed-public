@@ -1,0 +1,16 @@
+{
+  "samples": 2278,
+  "first_utc": "2026-12-12T17:55:25.666Z",
+  "last_utc": "2026-12-12T18:34:50.010Z",
+  "throttled_first": "0xe0000",
+  "throttled_last": "0xe0000",
+  "current_bits_seen": "0x0",
+  "sticky_bits_newly_set": "0x0",
+  "throttled": false,
+  "under_voltage": false,
+  "temp_c_max": 72.5,
+  "temp_c_min": 64.2,
+  "arm_hz_min": 600117184,
+  "arm_hz_max": 600169920,
+  "first_events": []
+}

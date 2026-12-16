@@ -1,0 +1,114 @@
+# Operation counts of the compared schemes, transcribed from the paper's Table V (computation) and
+# Table VI (ciphertext length), with the paper's Table IV unit prices and the totals the paper states in
+# Section VI-A/B. The stated totals are kept only to check the transcription
+# (tests/test_comparison.py recomputes them from Table IV): they are never used as results.
+#
+# Operation classes (Table IV): Ehc hash, Eepac point addition, Esmc scalar multiplication,
+# Eexc modular exponentiation, Einvc modular inversion, Emmc modular multiplication, Ebpc bilinear pairing.
+#
+# Phases: offline / online: {op: count}; "NA" = the scheme has no offline phase.
+# unsign (n ciphertexts, aggregate): {op: [a, b]} meaning (a*n + b) operations.
+# ciphertext: {unit: count} over |G|, |Zq|, |m|, |ID|, |T|.
+
+table_iv_ms:          # paper's Table IV (Intel Core i7-10700, 2.9 GHz, Windows 10)
+  Ehc: 0.0023
+  Eepac: 0.0288
+  Esmc: 1.0360
+  Eexc: 4.330
+  Einvc: 2.2260
+  Emmc: 3.8500
+  Ebpc: 5.8110
+
+# Which measured primitive prices each class (rows of bench_primitives / bench_baseline_prims).
+# See docs/DEVIATIONS.md, "Comparison pricing (M6)".
+pricing:
+  Ehc: H1                 # SHA-256 of a short tagged input
+  Eepac: point_add        # P-256 point addition
+  Esmc: mul               # P-256 k·Q, arbitrary point (the general case; fixed base is cheaper)
+  Eexc: modexp_3072_e256  # GMP powmod, 3072-bit modulus, 256-bit exponent (128-bit security)
+  Einvc: inv              # inversion mod q (256-bit)
+  Emmc: mul_mod           # multiplication mod q (256-bit)
+  Ebpc: pairing           # optimal ate pairing, BLS12-381 (arkworks)
+
+paper_sizes_bytes:    # Section VI-B ("element sizes specified in [16]")
+  G: 77
+  Zq: 32
+  m: 100
+  ID: 16
+  T: 16
+testbed_sizes_bytes:  # this testbed's encoding (D5): SEC1-compressed P-256 point, 32 B scalar, 8 B Ts
+  G: 33
+  Zq: 32
+  m: 100
+  ID: 16
+  T: 8
+
+schemes:
+  - key: shao14
+    label: "Shao et al. [14]"
+    offline: NA
+    online: {Esmc: 1, Ebpc: 1, Ehc: 2, Eexc: 1}
+    unsign: {Ebpc: [1, 1], Ehc: [2, 0], Emmc: [2, -2], Eepac: [1, -1]}
+    ciphertext: {G: 1, Zq: 1, m: 1, ID: 1, T: 1}
+    paper_stated: {total: 11.1816, unsign: [13.5444, -1.9178], ciphertext: 241}
+
+  - key: wang15
+    label: "Wang et al. [15]"
+    offline: NA
+    online: {Esmc: 3, Ehc: 2, Emmc: 1}
+    unsign: {Esmc: [2, 0], Ehc: [2, 0], Eepac: [2, 0]}
+    ciphertext: {G: 1, Zq: 1, m: 1, ID: 1, T: 1}
+    paper_stated: {total: 6.9626, unsign: [2.1342, 0], ciphertext: 241}
+
+  - key: chen16
+    label: "Chen et al. [16]"
+    offline: NA
+    online: {Esmc: 3, Ehc: 2, Emmc: 1}
+    unsign: {Esmc: [3, 2], Ehc: [3, 0], Emmc: [2, 0], Eepac: [3, 0]}
+    ciphertext: {G: 1, Zq: 1, m: 1, ID: 1, T: 1}
+    paper_stated: {total: 6.9626, unsign: [10.9013, 2.072], ciphertext: 241}
+
+  - key: hou24
+    label: "Hou et al. [24]"
+    offline: {Ebpc: 1, Eexc: 1, Einvc: 2, Ehc: 1, Esmc: 4, Eepac: 1}
+    online: {Ehc: 3, Esmc: 2, Emmc: 2}
+    unsign: {Ebpc: [5, 0], Esmc: [4, 0], Eexc: [1, 0], Ehc: [3, 0]}
+    ciphertext: {G: 2, Zq: 2, m: 1, ID: 1, T: 1}
+    paper_stated: {offline: 18.7681, online: 9.7789, total: 28.547, unsign: [37.5359, 0], ciphertext: 350}
+
+  - key: yang25
+    label: "Yang et al. [25]"
+    offline: {Esmc: 4, Ehc: 2, Eepac: 2}
+    online: {Einvc: 1, Emmc: 3, Ehc: 3}
+    unsign: {Esmc: [7, 0], Ehc: [4, 0], Einvc: [1, 0], Eepac: [1, -1]}
+    ciphertext: {G: 1, Zq: 2, m: 1, ID: 1, T: 1}
+    paper_stated: {offline: 4.2062, online: 13.7829, total: 17.9891, unsign: [9.516, -0.0288], ciphertext: 273}
+
+  - key: wang26
+    label: "Wang et al. [26]"
+    # Table V. The text of Section VI-A gives the offline phase as "2Esmc + 1Einvc + 3Ehc + 1Ebpc
+    # (≈ 13.9659 ms)", which matches neither Table V nor its own expression (see DEVIATIONS.md, notes).
+    offline: {Esmc: 2, Einvc: 1, Ehc: 3}
+    online: {Emmc: 1, Ehc: 1}
+    unsign: {Esmc: [3, 0], Ebpc: [1, 1], Ehc: [2, 0]}
+    ciphertext: {G: 1, Zq: 1, m: 2, ID: 1, T: 1}
+    paper_stated: {offline: 13.9659, online: 3.8523, total: 17.8182, unsign: [8.9236, 0], ciphertext: 341}
+
+  - key: yang27
+    label: "Yang et al. [27]"
+    offline: {Esmc: 5, Ehc: 3, Einvc: 1, Eepac: 2}
+    online: {Emmc: 1, Einvc: 1, Ehc: 2}
+    unsign: {Esmc: [4, 1], Emmc: [1, 0], Ehc: [3, 0], Einvc: [2, 0], Eepac: [2, 0]}
+    ciphertext: {G: 1, Zq: 2, m: 1, ID: 1, T: 1}
+    paper_stated: {offline: 7.4705, online: 6.0806, total: 13.5511, unsign: [12.5105, 1.036], ciphertext: 273}
+
+  - key: ours
+    label: "PS-OOSC (Table V counts)"
+    offline: {Esmc: 3, Ehc: 1, Eepac: 2}
+    online: {Ehc: 2, Einvc: 1}
+    unsign: {Einvc: [2, 0], Esmc: [2, 1], Eepac: [2, -1], Ehc: [2, 0]}
+    # Table VI gives 3|Zq| + |m| + |ID| + |T| (228 B), but γ = (PID, δ, β, M_v, Ts) holds one group element
+    # (M_v) and one scalar (β): |G| + |Zq| + |m| + |ID| + |T| (see DEVIATIONS.md, notes).
+    ciphertext: {G: 1, Zq: 1, m: 1, ID: 1, T: 1}
+    ciphertext_table_vi: {Zq: 3, m: 1, ID: 1, T: 1}
+    paper_stated: {offline: 3.1679, online: 2.2306, total: 5.3985, unsign: [6.5862, 1.0072], ciphertext: 228}

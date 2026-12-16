@@ -1,0 +1,10 @@
+== 2026-12-12T09:30:13Z
+temperature:   temp=71.1'C
+get_throttled: throttled=0xe0000   (0x0 = never throttled since boot)
+arm clock:     frequency(48)=1500345728
+cpu0: governor=performance cur=1500000 kHz min=600000 max=1500000 kHz
+cpu1: governor=performance cur=1500000 kHz min=600000 max=1500000 kHz
+cpu2: governor=performance cur=1500000 kHz min=600000 max=1500000 kHz
+cpu3: governor=performance cur=1500000 kHz min=600000 max=1500000 kHz
+wlan0:  SSID: <redacted>; freq: 2462; tx bitrate: 13.0 MBit/s;
+wlan0 Power save: off

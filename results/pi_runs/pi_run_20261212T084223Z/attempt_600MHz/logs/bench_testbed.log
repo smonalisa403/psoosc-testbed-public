@@ -1,0 +1,36 @@
+[testbed] host=linux-aarch64 FULL: warm-up 100, 5 runs x 1000 iterations; python 3.11.2
+  server 192.168.0.100 (RSU 5555, RTA 5556), mode optimized, parts ['registration', 'revocation', 'trace']
+  clock offset -1.5 ms
+  [registration] 100 warm-up + 5 x 1000 registrations
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/ps-oosc-pi/bench/bench_testbed.py", line 203, in <module>
+    main()
+  File "/home/user/ps-oosc-pi/bench/bench_testbed.py", line 185, in main
+    part_registration(cfg, c, rec, meta, registered)
+  File "/home/user/ps-oosc-pi/bench/bench_testbed.py", line 102, in part_registration
+    per_run = _timed_runs(cfg, sample, REG_ROWS)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/ps-oosc-pi/bench/bench_testbed.py", line 84, in _timed_runs
+    for k, v in one_sample().items():
+                ^^^^^^^^^^^^
+  File "/home/user/ps-oosc-pi/bench/bench_testbed.py", line 96, in sample
+    v = c.register(RID)
+        ^^^^^^^^^^^^^^^
+  File "/home/user/ps-oosc-pi/net/vehicle_client.py", line 178, in register
+    resp, t_rta = self.rg2(req.to_bytes())                        # RG2 (over TCP)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/ps-oosc-pi/net/vehicle_client.py", line 165, in rg2
+    reply = self.request(p.RG1, req_bytes)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/ps-oosc-pi/net/vehicle_client.py", line 120, in request
+    rtype, reply = p.recv_msg(sock)
+                   ^^^^^^^^^^^^^^^^
+  File "/home/user/ps-oosc-pi/net/protocol.py", line 70, in recv_msg
+    length, mtype = HEADER.unpack(_recv_exactly(sock, HEADER.size))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/ps-oosc-pi/net/protocol.py", line 61, in _recv_exactly
+    chunk = sock.recv(n - len(buf))
+            ^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: timed out

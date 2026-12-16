@@ -1,0 +1,48 @@
+{
+  "timestamp_utc": "2026-12-07T18:17:34+00:00",
+  "cpu_model": "Apple M2",
+  "cores_logical": 8,
+  "cores_physical": 8,
+  "ram_bytes": 8589934592,
+  "os": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "system": "Darwin",
+  "kernel": "24.6.0",
+  "machine": "arm64",
+  "python": "3.13.3",
+  "python_implementation": "CPython",
+  "libraries": {
+    "pycryptodome": "4.7.0",
+    "gmpy2": "2.3.2",
+    "psoosc": "0.1.0"
+  },
+  "git": {
+    "commit": "aeda422689c303462ad0ed75025da71134035d03",
+    "dirty": false
+  },
+  "cpufreq": {},
+  "power": {
+    "source": "AC Power",
+    "low_power_mode": "0"
+  },
+  "args": {
+    "quick": false,
+    "host": "darwin-arm64",
+    "out": null,
+    "msg_len": 100
+  },
+  "bench": "primitives",
+  "host_label": "darwin-arm64",
+  "quick": false,
+  "methodology": {
+    "warmup": 100,
+    "runs": 5,
+    "iters": 1000,
+    "timer": "time.perf_counter_ns",
+    "gc_disabled_in_timed_loops": true
+  },
+  "timer_overhead_ns": 42.0,
+  "started_utc": "2026-12-07T18:17:22+00:00",
+  "throttled_before": null,
+  "throttled_after": null,
+  "csv": "primitives_darwin-arm64_20261207T181722Z.csv"
+}

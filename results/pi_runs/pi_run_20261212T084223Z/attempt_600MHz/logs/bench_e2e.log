@@ -1,0 +1,40 @@
+[e2e] host=linux-aarch64 FULL: warm-up 100, 5 runs x 1000 iterations; python 3.11.2
+  server 192.168.0.100:5555, modes ['faithful', 'optimized'], 5000 back-to-back + 1000 after 500 ms idle, warm-up 100
+[faithful] PID=11e2930de913df2a789375f86c00e372 registered; clock offset +2.5 ms; 6100 offline tokens in 124.7 s
+  Total                        mode=faithful scenario=b2b               median  27.516 ms  p95 275.603 ms  (n=5000)
+  OnSign                       mode=faithful scenario=b2b               median   2.849 ms  p95   3.252 ms  (n=5000)
+  Encode                       mode=faithful scenario=b2b               median  646.00 us  p95  761.63 us  (n=5000)
+  Network                      mode=faithful scenario=b2b               median  20.406 ms  p95 267.174 ms  (n=5000)
+  RSU                          mode=faithful scenario=b2b               median   3.077 ms  p95   5.520 ms  (n=5000)
+  [faithful/b2b] accepted 4993/5000   <-- 7 NOT ACCEPTED: {'accept': 4993, 'stale': 7}
+  Total                        mode=faithful scenario=idle              median 113.460 ms  p95 767.116 ms  (n=1000)
+  OnSign                       mode=faithful scenario=idle              median   3.188 ms  p95   3.306 ms  (n=1000)
+  Encode                       mode=faithful scenario=idle              median  661.37 us  p95  751.43 us  (n=1000)
+  Network                      mode=faithful scenario=idle              median 104.184 ms  p95 757.324 ms  (n=1000)
+  RSU                          mode=faithful scenario=idle              median   5.650 ms  p95   5.820 ms  (n=1000)
+  [faithful/idle] accepted 982/1000   <-- 18 NOT ACCEPTED: {'accept': 982, 'stale': 18}
+[optimized] PID=ce2f231fd604253afa7659bc324dc4a2 registered; clock offset -2.5 ms; 6100 offline tokens in 67.1 s
+  Total                        mode=optimized scenario=b2b              median  18.122 ms  p95 181.853 ms  (n=5000)
+  OnSign                       mode=optimized scenario=b2b              median  255.78 us  p95  397.11 us  (n=5000)
+  Encode                       mode=optimized scenario=b2b              median  703.27 us  p95  821.88 us  (n=5000)
+  Network                      mode=optimized scenario=b2b              median  14.061 ms  p95 175.707 ms  (n=5000)
+  RSU                          mode=optimized scenario=b2b              median   2.937 ms  p95   5.416 ms  (n=5000)
+  [optimized/b2b] accepted 4998/5000   <-- 2 NOT ACCEPTED: {'accept': 4998, 'stale': 2}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/ps-oosc-pi/bench/bench_e2e.py", line 155, in <module>
+    main()
+  File "/home/user/ps-oosc-pi/bench/bench_e2e.py", line 125, in main
+    samples, verdicts = run_scenario(c, msgs, idle_s)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/ps-oosc-pi/bench/bench_e2e.py", line 79, in run_scenario
+    rtype, reply = p.recv_msg(sock)
+                   ^^^^^^^^^^^^^^^^
+  File "/home/user/ps-oosc-pi/net/protocol.py", line 70, in recv_msg
+    length, mtype = HEADER.unpack(_recv_exactly(sock, HEADER.size))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/ps-oosc-pi/net/protocol.py", line 61, in _recv_exactly
+    chunk = sock.recv(n - len(buf))
+            ^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: timed out

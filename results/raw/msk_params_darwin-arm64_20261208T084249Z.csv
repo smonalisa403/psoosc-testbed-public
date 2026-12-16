@@ -1,0 +1,9 @@
+kind,item,input,code,n,k,t,guaranteed,entropy_loss_bits,remaining_key_bits,helper,helper_bytes,output,output_bytes,votes_enrol,votes_recover,bytes
+stage,bio,template b (256 bits),"BCH(511, 295) over GF(2^9), shortened",256,40,26,any ≤ 26 bit errors (10.2 %),216,40,tau_TA,48,T_TA,32,1,1,
+stage,puf,PUF response R_TA (1533 bits),"Rep(3) ∘ BCH(511, 421) over GF(2^9)",1533,421,10 triples,"any ≤ 21 bit errors, or ≤ 10 wrong triples",1112,421,B_TA,208,A_TA,32,11,1,
+stored,P_pub,,,,,,,,,,,,,,,33
+stored,tau_TA,,,,,,,,,,,,,,,48
+stored,B_TA,,,,,,,,,,,,,,,208
+stored,ch_TA,,,,,,,,,,,,,,,32
+stored,D_TA,,,,,,,,,,,,,,,32
+stored,total,,,,,,,,,,,,,,,353

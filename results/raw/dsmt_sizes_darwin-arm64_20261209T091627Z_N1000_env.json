@@ -1,0 +1,61 @@
+{
+  "timestamp_utc": "2026-12-09T09:16:27+00:00",
+  "cpu_model": "Apple M2",
+  "cores_logical": 8,
+  "cores_physical": 8,
+  "ram_bytes": 8589934592,
+  "os": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "system": "Darwin",
+  "kernel": "24.6.0",
+  "machine": "arm64",
+  "python": "3.13.3",
+  "python_implementation": "CPython",
+  "libraries": {
+    "pycryptodome": "4.7.0",
+    "gmpy2": "2.3.2",
+    "psoosc": "0.1.0"
+  },
+  "git": {
+    "commit": "337dd4bbfb047d8aeeff73b830a0e23c4e51c590",
+    "dirty": false
+  },
+  "cpufreq": {},
+  "power": {
+    "source": "AC Power",
+    "low_power_mode": "0"
+  },
+  "args": {
+    "quick": false,
+    "host": "darwin-arm64",
+    "out": null,
+    "require_ac": true,
+    "only": null,
+    "N": null,
+    "cache_mb": 64,
+    "keep": null,
+    "resume": true
+  },
+  "bench": "dsmt_sizes",
+  "host_label": "darwin-arm64",
+  "quick": false,
+  "csv": "dsmt_sizes_darwin-arm64_20261209T091627Z_N1000.csv",
+  "started_utc": "20261209T091627Z",
+  "dsmt_depth": 32,
+  "ledger_backend": "SQLite file, WAL, synchronous=NORMAL; RTA index in a separate SQLite file",
+  "sqlite_cache": "64 MB per connection (PRAGMA cache_size=-65536)",
+  "population": "filler pseudonyms through RTA.register_pseudonym in transactions of 20000 blocks; leaves 0..299 = 100 vehicles x 3 pseudonyms, others 1 per vehicle",
+  "iterations_rule": "100 warm-up + 5 x 1000; chain_verify_*: 1 warm-up + 5 x 1",
+  "rollback": "register, dsmt_insert, block_append, revoke_* are undone after every sample (untimed); root and height are checked after each undo",
+  "sizes": [
+    1000,
+    10000,
+    100000,
+    1000000
+  ],
+  "sqlite_cache_mb": 64,
+  "require_ac": true,
+  "output": "one dsmt + one dsmt_sizes file per size, written as soon as the size is finished",
+  "resumed_sizes": {},
+  "size_N": 1000,
+  "population_seconds": 0.1
+}

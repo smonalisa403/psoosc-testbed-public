@@ -1,0 +1,46 @@
+{
+  "timestamp_utc": "2026-12-07T18:34:59+00:00",
+  "cpu_model": "Apple M2",
+  "cores_logical": 8,
+  "cores_physical": 8,
+  "ram_bytes": 8589934592,
+  "os": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "system": "Darwin",
+  "kernel": "24.6.0",
+  "machine": "arm64",
+  "python": "3.13.3",
+  "python_implementation": "CPython",
+  "libraries": {
+    "pycryptodome": "4.7.0",
+    "gmpy2": "2.3.2",
+    "psoosc": "0.1.0"
+  },
+  "git": {
+    "commit": "aeda422689c303462ad0ed75025da71134035d03",
+    "dirty": false
+  },
+  "cpufreq": {},
+  "power": {
+    "source": "AC Power",
+    "low_power_mode": "0"
+  },
+  "args": {
+    "host": "darwin-arm64",
+    "msg_lens": [
+      100,
+      50,
+      200
+    ],
+    "quick": false
+  },
+  "bench": "comm_cost",
+  "host_label": "darwin-arm64",
+  "csv": "comm_cost_darwin-arm64_20261207T183459Z.csv",
+  "paper_convention_bytes": {
+    "G": 77,
+    "Zq": 32,
+    "ID": 16,
+    "T": 16,
+    "m": "msg_len"
+  }
+}

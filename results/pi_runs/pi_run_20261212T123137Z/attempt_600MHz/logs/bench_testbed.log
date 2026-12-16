@@ -1,0 +1,25 @@
+[testbed] host=linux-armv7l-armhf32 FULL: warm-up 100, 5 runs x 1000 iterations; python 3.11.2
+  server 192.168.0.102 (RSU 5555, RTA 5556), mode optimized, parts ['registration', 'revocation', 'trace']
+  clock offset +1.5 ms
+  [registration] 100 warm-up + 5 x 1000 registrations
+  RG1                          mode=optimized part=registration         median  11.035 ms  p95  11.424 ms  (n=5000)
+  RG2_RTT                      mode=optimized part=registration         median  12.264 ms  p95  14.427 ms  (n=5000)
+  RG2_RTA                      mode=optimized part=registration         median   4.817 ms  p95   5.713 ms  (n=5000)
+  RG2_net                      mode=optimized part=registration         median   7.466 ms  p95   9.404 ms  (n=5000)
+  RG3                          mode=optimized part=registration         median  13.085 ms  p95  13.598 ms  (n=5000)
+  Publish_RTT                  mode=optimized part=registration         median   6.845 ms  p95   9.116 ms  (n=5000)
+  Publish_RTA                  mode=optimized part=registration         median   2.015 ms  p95   2.745 ms  (n=5000)
+  Total_RG1-RG3                mode=optimized part=registration         median  36.457 ms  p95  38.881 ms  (n=5000)
+  Total_with_ledger            mode=optimized part=registration         median  43.196 ms  p95  47.032 ms  (n=5000)
+  [revocation] 100 warm-up + 5 x 1000 revocations
+  Total                        mode=optimized part=revocation           median   8.579 ms  p95  10.413 ms  (n=5000)
+  RTA_revoke                   mode=optimized part=revocation           median  315.38 us  p95  455.34 us  (n=5000)
+  Revoke_net                   mode=optimized part=revocation           median   3.619 ms  p95   4.590 ms  (n=5000)
+  OnSign                       mode=optimized part=revocation           median  266.91 us  p95  384.33 us  (n=5000)
+  RSU_reject                   mode=optimized part=revocation           median  683.98 us  p95  936.29 us  (n=5000)
+  Msg_net                      mode=optimized part=revocation           median   3.658 ms  p95   4.825 ms  (n=5000)
+  [revocation] 5100/5100 next messages rejected as revoked; timeouts 0
+  [trace] 100 warm-up + 5 x 1000 traces over 5100 PIDs
+  Trace_RTA                    mode=optimized part=trace                median   2.207 ms  p95   2.727 ms  (n=5000)
+  Trace_RTT                    mode=optimized part=trace                median   5.117 ms  p95   6.163 ms  (n=5000)
+wrote results/pi_run_20261212T123137Z/attempt_600MHz/raw/testbed_linux-armv7l-armhf32_20261212T125830Z.csv

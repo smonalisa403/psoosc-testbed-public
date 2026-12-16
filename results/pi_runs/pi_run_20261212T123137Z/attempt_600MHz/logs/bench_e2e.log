@@ -1,0 +1,29 @@
+[e2e] host=linux-armv7l-armhf32 FULL: warm-up 100, 5 runs x 1000 iterations; python 3.11.2
+  server 192.168.0.102:5555, modes ['faithful', 'optimized'], 5000 back-to-back + 1000 after 500 ms idle, warm-up 100
+[faithful] PID=7214899fb116a92928e81d2a88972bae registered; clock offset +6.0 ms; 6100 offline tokens in 124.7 s
+  Total                        mode=faithful scenario=b2b               median   9.332 ms  p95  56.526 ms  (n=5000)
+  OnSign                       mode=faithful scenario=b2b               median   2.766 ms  p95   3.122 ms  (n=5000)
+  Encode                       mode=faithful scenario=b2b               median  635.78 us  p95  719.52 us  (n=5000)
+  Network                      mode=faithful scenario=b2b               median   3.057 ms  p95  48.786 ms  (n=5000)
+  RSU                          mode=faithful scenario=b2b               median   2.588 ms  p95   4.843 ms  (n=5000)
+  [faithful/b2b] accepted 5000/5000; late (stale) 0, lost (timeout) 0: late-or-lost rate 0.00 %
+  Total                        mode=faithful scenario=idle              median 113.507 ms  p95 116.975 ms  (n=1000)
+  OnSign                       mode=faithful scenario=idle              median   3.167 ms  p95   3.269 ms  (n=1000)
+  Encode                       mode=faithful scenario=idle              median  656.91 us  p95  745.00 us  (n=1000)
+  Network                      mode=faithful scenario=idle              median 104.661 ms  p95 108.390 ms  (n=1000)
+  RSU                          mode=faithful scenario=idle              median   5.324 ms  p95   5.687 ms  (n=1000)
+  [faithful/idle] accepted 1000/1000; late (stale) 0, lost (timeout) 0: late-or-lost rate 0.00 %
+[optimized] PID=28b18043f819613072a417355915e005 registered; clock offset -6.5 ms; 6100 offline tokens in 67.1 s
+  Total                        mode=optimized scenario=b2b              median   7.411 ms  p95  10.815 ms  (n=5000)
+  OnSign                       mode=optimized scenario=b2b              median  226.48 us  p95  360.20 us  (n=5000)
+  Encode                       mode=optimized scenario=b2b              median  668.99 us  p95  776.72 us  (n=5000)
+  Network                      mode=optimized scenario=b2b              median   3.814 ms  p95   7.045 ms  (n=5000)
+  RSU                          mode=optimized scenario=b2b              median   2.549 ms  p95   3.603 ms  (n=5000)
+  [optimized/b2b] accepted 5000/5000; late (stale) 0, lost (timeout) 0: late-or-lost rate 0.00 %
+  Total                        mode=optimized scenario=idle             median 113.391 ms  p95 116.215 ms  (n=1000)
+  OnSign                       mode=optimized scenario=idle             median  446.81 us  p95  500.34 us  (n=1000)
+  Encode                       mode=optimized scenario=idle             median  805.35 us  p95  879.14 us  (n=1000)
+  Network                      mode=optimized scenario=idle             median 107.224 ms  p95 110.008 ms  (n=1000)
+  RSU                          mode=optimized scenario=idle             median   5.248 ms  p95   5.665 ms  (n=1000)
+  [optimized/idle] accepted 999/1000; late (stale) 1, lost (timeout) 0: late-or-lost rate 0.10 %   <-- 1 NOT ACCEPTED: {'accept': 999, 'stale': 1}
+wrote results/pi_run_20261212T123137Z/attempt_600MHz/raw/e2e_linux-armv7l-armhf32_20261212T123251Z.csv

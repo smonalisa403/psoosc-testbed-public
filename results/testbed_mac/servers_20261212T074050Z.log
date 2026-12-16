@@ -1,0 +1,44 @@
+====================================================================================================
+ PS-OOSC testbed - laptop: RTA (Setup, RG2/RG4, IV-F Register/Revoke/Trace) + RSU (Un-SignCryption)
+ started 2026-12-12T13:10:51+05:30   python 3.13.3   curve P-256
+====================================================================================================
+[13:10:51.084] RTA | IV-A Setup: s <-R Zq*, P_pub = s.P; msk protected with the emulated biometric + PUF (FGen, PUF, FGen, D_TA, ch_TA); s and T_TA deleted          40.6000 ms
+[13:10:51.084] RTA |          kept only (P_pub, tau_TA, B_TA, ch_TA, D_TA); P_pub = 0292089034895e6b..
+[13:10:51.084] RTA | Ledger (local SQLite, DSMT depth 32) ready, height 0
+[13:10:51.085] RSU | RG4  RSU mode=faithful  ID_rsu=922c019ebbc88c95.. registered with the RTA (mu_rsu.P == R_rsu + h_rsu.P_pub ok), on the ledger   1.1446 ms
+[13:10:51.086] RSU | RG4  RSU mode=optimized ID_rsu=02d292db2d95a82d.. registered with the RTA (mu_rsu.P == R_rsu + h_rsu.P_pub ok), on the ledger   0.7930 ms
+[13:10:51.086] SRV | listening on 0.0.0.0: RSU port 5555, RTA port 5556 (|m| = 100 B, dT = 2000 ms)
+[13:10:51.086] SRV | ready. Waiting for the vehicle (Ctrl-C to stop).
+[13:11:28.527] RTA | connection from 192.168.0.101:57408
+[13:11:31.043] RTA | connection from 192.168.0.101:57408 closed
+[13:11:31.300] RTA | connection from 192.168.0.101:57416
+[13:11:33.894] RTA | connection from 192.168.0.101:57416 closed
+[13:11:33.950] RTA | connection from 192.168.0.101:43176
+[13:11:36.038] RTA | connection from 192.168.0.101:43176 closed
+[13:11:36.596] RSU | connection from 192.168.0.101:34396
+[13:11:36.601] RTA | connection from 192.168.0.101:43190
+[13:11:36.602] RSU | HELLO from 192.168.0.101:34396: mode=optimized, sent Sigma (P_pub, |m|), dT and (ID_rsu, X_rsu, R_rsu) of RSU 02d292db2d95a82d..
+[13:11:36.856] RTA | RG2  PID=631b85b04806f006..  msk recovered (bio' -> FRep -> PUF -> FRep, ch_TA ok), RID = PID xor H3(s.X_v) checked, (R_v, mu_v) issued   62.6425 ms
+[13:11:36.875] RTA | IV-F Register PID=631b85b04806f006.. -> DSMT leaf 0, new root cbc8edfd18ad22e5.., block #3 appended   0.6506 ms
+[13:11:36.991] RSU | Un-Sign  gamma 189 B  PID=631b85b04806f006..  ACCEPT   m recovered; Ts fresh, PID active on the ledger, US1-US3 passed   2.6067 ms
+[13:11:37.002] RSU | Un-Sign  gamma 189 B  PID=631b85b04806f006..  ACCEPT   m recovered; Ts fresh, PID active on the ledger, US1-US3 passed   1.4289 ms
+[13:11:37.037] RSU | Un-Sign  gamma 189 B  PID=631b85b04806f006..  ACCEPT   m recovered; Ts fresh, PID active on the ledger, US1-US3 passed   1.6952 ms
+[13:11:37.065] RSU | Un-Sign  gamma 189 B  PID=631b85b04806f006..  ACCEPT   m recovered; Ts fresh, PID active on the ledger, US1-US3 passed   2.2221 ms
+[13:11:37.123] RSU | Un-Sign  gamma 189 B  PID=631b85b04806f006..  ACCEPT   m recovered; Ts fresh, PID active on the ledger, US1-US3 passed   2.5831 ms
+[13:11:37.156] RSU | Un-Sign  gamma 189 B  PID=631b85b04806f006..  ACCEPT   m recovered; Ts fresh, PID active on the ledger, US1-US3 passed   2.6025 ms
+[13:11:37.184] RSU | Un-Sign  gamma 189 B  PID=631b85b04806f006..  ACCEPT   m recovered; Ts fresh, PID active on the ledger, US1-US3 passed   2.0033 ms
+[13:11:37.255] RSU | Un-Sign  gamma 189 B  PID=631b85b04806f006..  ACCEPT   m recovered; Ts fresh, PID active on the ledger, US1-US3 passed   2.9767 ms
+[13:11:37.320] RSU | Un-Sign  gamma 189 B  PID=631b85b04806f006..  ACCEPT   m recovered; Ts fresh, PID active on the ledger, US1-US3 passed   3.3621 ms
+[13:11:37.329] RSU | Un-Sign  gamma 189 B  PID=631b85b04806f006..  ACCEPT   m recovered; Ts fresh, PID active on the ledger, US1-US3 passed   2.6047 ms
+[13:11:37.341] RSU | Un-Sign  gamma 189 B  PID=631b85b04806f006..  REJECT   invalid: US3 batch equation failed; batch of one, so US4 isolates it without further checks   2.3653 ms
+[13:11:37.359] RSU | Un-Sign  gamma 189 B  PID=631b85b04806f006..  REJECT   replay: (PID, Ts, beta) already accepted within dT (D8)   0.5675 ms
+[13:11:37.371] RTA | IV-F Revoke PID=631b85b04806f006.. -> 1 leaf(s) set to H("0"), new root 4e2143119f1696a7.., block #4 appended, index removed, vehicle revoked   0.4517 ms
+[13:11:37.391] RSU | Un-Sign  gamma 189 B  PID=631b85b04806f006..  REJECT   PID revoked on the ledger (IV-F Validate: leaf = H("0"))   0.5920 ms
+[13:11:37.407] RTA | IV-F Trace PID=631b85b04806f006.. -> msk recovered (bio + PUF), RID = PID xor H3(s.X_v) = 42508fb093e45d4c82a352e028ae9eb5   2.3377 ms
+[13:11:37.435] RSU | connection from 192.168.0.101:34396 closed
+[13:11:37.435] RTA | connection from 192.168.0.101:43190 closed
+
+====================================================================================================
+ stopped. Un-SignCryption verdicts {'accept': 10, 'invalid': 1, 'replay': 1, 'revoked': 1}; RTA operations {'RG2': 1, 'Register': 1, 'Revoke': 1, 'Trace': 1}; ledger height 4; errors 0; power events 0
+====================================================================================================
+summary written to results/testbed_mac/servers_20261212T074050Z_summary.json

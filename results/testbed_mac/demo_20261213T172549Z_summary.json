@@ -1,0 +1,125 @@
+{
+  "env": {
+    "timestamp_utc": "2026-12-13T21:48:50+00:00",
+    "cpu_model": "Apple M2",
+    "cores_logical": 8,
+    "cores_physical": 8,
+    "ram_bytes": 8589934592,
+    "os": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+    "system": "Darwin",
+    "kernel": "24.6.0",
+    "machine": "arm64",
+    "python": "3.13.3",
+    "python_implementation": "CPython",
+    "platform_bits": {
+      "python_bits": 64,
+      "kernel_machine": "arm64",
+      "kernel_bits": 64,
+      "kernel_release": "24.6.0"
+    },
+    "host_label_rule": "darwin-arm64",
+    "wifi": null,
+    "libraries": {
+      "pycryptodome": "4.7.0",
+      "gmpy2": "2.3.2",
+      "numpy": "2.4.6",
+      "psoosc": "0.1.0"
+    },
+    "library_details": {
+      "gmpy2": {
+        "distribution": "gmpy2",
+        "pinned": "2.3.2",
+        "version": "2.3.2",
+        "file": "/Users/user/Documents/ps-oosc-testbed/.venv/lib/python3.13/site-packages/gmpy2/__init__.py",
+        "source": "pip",
+        "module_version": "2.3.2",
+        "mp_version": "GMP 6.3.0",
+        "mpfr_version": "MPFR 4.2.2",
+        "mpc_version": "MPC 1.4.1",
+        "differs_from_pin": false
+      },
+      "pycryptodome": {
+        "distribution": "pycryptodome",
+        "pinned": "4.7.0",
+        "version": "4.7.0",
+        "file": "/Users/user/Documents/ps-oosc-testbed/.venv/lib/python3.13/site-packages/Crypto/__init__.py",
+        "source": "pip",
+        "differs_from_pin": false
+      },
+      "numpy": {
+        "distribution": "numpy",
+        "pinned": "2.4.6",
+        "version": "2.4.6",
+        "file": "/Users/user/Documents/ps-oosc-testbed/.venv/lib/python3.13/site-packages/numpy/__init__.py",
+        "source": "pip",
+        "differs_from_pin": false
+      },
+      "py_arkworks_bls12381": {
+        "distribution": "py_arkworks_bls12381",
+        "pinned": "0.5.0",
+        "version": "0.5.0",
+        "file": "/Users/user/Documents/ps-oosc-testbed/.venv/lib/python3.13/site-packages/py_arkworks_bls12381/__init__.py",
+        "source": "pip",
+        "differs_from_pin": false
+      }
+    },
+    "git": {
+      "commit": "1e7285c26c848279e043d086172be3b52a877cd8",
+      "dirty": false
+    },
+    "cpufreq": {},
+    "power": {
+      "source": "Battery Power",
+      "low_power_mode": "0"
+    },
+    "args": {
+      "role": "mac_servers",
+      "msg_len": 100,
+      "delta_T_ms": 2000,
+      "rsu_port": 5555,
+      "rta_port": 5556
+    }
+  },
+  "started": "2026-12-13T22:55:54+05:30",
+  "on_ac_power": false,
+  "power_events_since_start": [
+    "2026-12-13 23:07:34 +0530 Assertions Summary- [System: PrevIdle PrevDisp DeclUser kDisp] Using Batt(Charge: 97)",
+    "2026-12-13 23:28:44 +0530 Assertions Summary- [System: PrevIdle PrevDisp DeclUser kDisp] Using Batt(Charge: 100)",
+    "2026-12-14 01:02:50 +0530 Assertions Summary- [System: PrevIdle PrevDisp DeclUser kDisp] Using Batt(Charge: 90)",
+    "2026-12-14 01:02:54 +0530 Assertions Summary- [System: PrevIdle PrevDisp DeclUser SRPrevSleep kCPU kDisp] Using Batt(Charge: 90)",
+    "2026-12-14 01:02:55 +0530 Assertions Summary- [System: PrevIdle PrevDisp DeclUser kDisp] Using Batt(Charge: 90)",
+    "2026-12-14 01:02:55 +0530 Sleep Entering Sleep state due to 'Clamshell Sleep':TCPKeepAlive=active Using Batt (Charge:90%) 87 secs",
+    "2026-12-14 01:04:24 +0530 Assertions Summary- [System: PrevIdle PrevDisp DeclUser PushSrvc SRPrevSleep kCPU kDisp] Using Batt(Charge: 89",
+    "2026-12-14 01:04:35 +0530 Sleep Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Using Batt (Charge:89%) 48 secs",
+    "2026-12-14 01:05:42 +0530 Assertions Summary- [System: PrevIdle PrevDisp DeclUser kDisp] Using Batt(Charge: 89)",
+    "2026-12-14 01:05:42 +0530 Sleep Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Using Batt (Charge:89%) 947 secs",
+    "2026-12-14 01:21:30 +0530 Assertions Summary- [System: PrevIdle PrevDisp DeclUser PushSrvc kCPU kDisp] Using Batt(Charge: 89)",
+    "2026-12-14 01:21:31 +0530 Assertions Summary- [System: PrevIdle PrevDisp DeclUser kDisp] Using Batt(Charge: 89)",
+    "2026-12-14 01:21:31 +0530 Sleep Entering Sleep state due to 'Sleep Service Back to Sleep':TCPKeepAlive=active Using Batt (Charge:89%) 1003 secs",
+    "2026-12-14 01:38:15 +0530 Assertions Summary- [System: PrevIdle PrevDisp DeclUser PushSrvc kCPU kDisp] Using Batt(Charge: 89)",
+    "2026-12-14 01:38:16 +0530 Assertions Summary- [System: PrevIdle PrevDisp DeclUser kDisp] Using Batt(Charge: 89)",
+    "2026-12-14 01:38:16 +0530 Sleep Entering Sleep state due to 'Sleep Service Back to Sleep':TCPKeepAlive=active Using Batt (Charge:89%) 58 secs",
+    "2026-12-14 01:39:15 +0530 Assertions Summary- [System: PrevIdle PrevDisp DeclUser PushSrvc SRPrevSleep kCPU kDisp] Using Batt(Charge: 89",
+    "2026-12-14 01:39:25 +0530 Sleep Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Using Batt (Charge:89%) 47 secs",
+    "2026-12-14 01:40:31 +0530 Assertions Summary- [System: PrevIdle PrevDisp DeclUser kDisp] Using Batt(Charge: 89)",
+    "2026-12-14 01:40:35 +0530 Assertions Summary- [System: PrevIdle PrevDisp DeclUser IPushSrvc kCPU kDisp] Using Batt(Charge: 89)",
+    "2026-12-14 01:40:54 +0530 Assertions Summary- [System: PrevIdle PrevDisp DeclUser kDisp] Using Batt(Charge: 89)"
+  ],
+  "verdicts": {
+    "accept": 1,
+    "invalid": 1,
+    "replay": 1,
+    "revoked": 1
+  },
+  "rta_operations": {
+    "RG2": 1,
+    "Register": 1,
+    "Revoke": 1,
+    "Trace": 1
+  },
+  "errors": 0,
+  "connections": 5,
+  "setup_ns": 36376542,
+  "ledger_height": 4,
+  "demo": true
+}

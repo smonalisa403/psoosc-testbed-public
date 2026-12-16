@@ -1,0 +1,63 @@
+{
+  "timestamp_utc": "2026-12-08T07:09:18+00:00",
+  "cpu_model": "Apple M2",
+  "cores_logical": 8,
+  "cores_physical": 8,
+  "ram_bytes": 8589934592,
+  "os": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "system": "Darwin",
+  "kernel": "24.6.0",
+  "machine": "arm64",
+  "python": "3.13.3",
+  "python_implementation": "CPython",
+  "libraries": {
+    "pycryptodome": "4.7.0",
+    "gmpy2": "2.3.2",
+    "psoosc": "0.1.0"
+  },
+  "git": {
+    "commit": "7b49ca176facb944670b44007ad1fd18f8d386e4",
+    "dirty": false
+  },
+  "cpufreq": {},
+  "power": {
+    "source": "AC Power",
+    "low_power_mode": "0"
+  },
+  "args": {
+    "quick": false,
+    "host": "darwin-arm64",
+    "out": null,
+    "only": null,
+    "parts": [
+      "timing",
+      "rates",
+      "impostor"
+    ],
+    "trials": 1000,
+    "impostor_trials": 10000,
+    "seed": 1686363758567247473
+  },
+  "bench": "msk_rates",
+  "host_label": "darwin-arm64",
+  "quick": false,
+  "csv": "msk_rates_darwin-arm64_20261208T070918Z.csv",
+  "started_utc": "20261208T070918Z",
+  "seed": 1686363758567247473,
+  "wall_s": 11.738688945770264,
+  "emulation": {
+    "d": 128,
+    "template_bits": 256,
+    "sigma_default": 0.1,
+    "p_noise_default": 0.03,
+    "puf_enroll_votes": 11,
+    "bch": {
+      "m": 9,
+      "n_full": 511,
+      "k_full": 295,
+      "n": 256,
+      "k": 40,
+      "t": 26
+    }
+  }
+}

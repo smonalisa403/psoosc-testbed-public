@@ -1,0 +1,37 @@
+[primitives] host=linux-aarch64 FULL: warm-up 100, 5 runs x 1000 iterations; python 3.11.2
+  mul_G                                                                 median  631.53 us  p95  641.89 us  (n=5000)
+  mul                                                                   median   3.441 ms  p95   3.458 ms  (n=5000)
+  point_add                                                             median   28.82 us  p95   30.28 us  (n=5000)
+  point_add_inf                                                         median   28.70 us  p95   29.52 us  (n=5000)
+  point_eq                                                              median    9.17 us  p95    9.70 us  (n=5000)
+  compress                                                              median  238.61 us  p95  248.37 us  (n=5000)
+  decompress                                                            median   1.180 ms  p95   1.208 ms  (n=5000)
+  mul_mod                                                               median    4.49 us  p95    4.60 us  (n=5000)
+  add_mod                                                               median     736 ns  p95     791 ns  (n=5000)
+  inv                                                                   median    9.83 us  p95   10.20 us  (n=5000)
+  H1                           input_bytes=137                          median    7.46 us  p95    7.67 us  (n=5000)
+  H2                           input_bytes=68                           median    6.93 us  p95    7.11 us  (n=5000)
+  H3                           input_bytes=33 output_bytes=16           median  251.76 us  p95  261.65 us  (n=5000)
+  H4                           input_bytes=88                           median   14.94 us  p95   15.30 us  (n=5000)
+  H5                           input_bytes=33 output_bytes=100          median  251.67 us  p95  261.67 us  (n=5000)
+  H5_enc                       input_bytes=33 output_bytes=100          median   11.02 us  p95   11.19 us  (n=5000)
+  H6                           input_bytes=235                          median   16.46 us  p95   16.82 us  (n=5000)
+  xor                          bytes=100                                median    3.65 us  p95    3.80 us  (n=5000)
+  cat_6fields                  fields=6                                 median    6.82 us  p95    7.19 us  (n=5000)
+  ct_new                                                                median    4.86 us  p95    5.09 us  (n=5000)
+  ct_encode                    bytes=189                                median  242.70 us  p95  251.56 us  (n=5000)
+  ct_decode                    bytes=189                                median   1.191 ms  p95   1.222 ms  (n=5000)
+  msk_enroll                                                            median   2.306 ms  p95   2.512 ms  (n=5000)
+  msk_reproduce                                                         median   2.711 ms  p95   3.321 ms  (n=5000)
+  protect_msk                                                           median   2.750 ms  p95   2.989 ms  (n=5000)
+  recover_msk                                                           median   3.342 ms  p95   4.029 ms  (n=5000)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/ps-oosc-pi/bench/bench_primitives.py", line 146, in <module>
+    main()
+  File "/home/user/ps-oosc-pi/bench/bench_primitives.py", line 142, in main
+    rec.write()
+  File "/home/user/ps-oosc-pi/bench/common.py", line 315, in write
+    raise ThrottledError(f"throttling detected: before={self.throttled_before} after={after}; "
+bench.common.ThrottledError: throttling detected: before=throttled=0x0 after=throttled=0x80008; run discarded

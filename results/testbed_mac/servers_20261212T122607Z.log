@@ -1,0 +1,16 @@
+====================================================================================================
+ PS-OOSC testbed - laptop: RTA (Setup, RG2/RG4, IV-F Register/Revoke/Trace) + RSU (Un-SignCryption)
+ started 2026-12-12T17:56:07+05:30   python 3.13.3   curve P-256
+====================================================================================================
+[17:56:07.935] RTA | IV-A Setup: s <-R Zq*, P_pub = s.P; msk protected with the emulated biometric + PUF (FGen, PUF, FGen, D_TA, ch_TA); s and T_TA deleted          37.8264 ms
+[17:56:07.935] RTA |          kept only (P_pub, tau_TA, B_TA, ch_TA, D_TA); P_pub = 039d4352eabff92a..
+[17:56:07.935] RTA | Ledger (local SQLite, DSMT depth 32) ready, height 0
+[17:56:07.936] RSU | RG4  RSU mode=faithful  ID_rsu=e47f633cbe83ba3c.. registered with the RTA (mu_rsu.P == R_rsu + h_rsu.P_pub ok), on the ledger   1.0452 ms
+[17:56:07.937] RSU | RG4  RSU mode=optimized ID_rsu=11ecffb6fedbbd00.. registered with the RTA (mu_rsu.P == R_rsu + h_rsu.P_pub ok), on the ledger   0.7549 ms
+[17:56:07.937] SRV | listening on 0.0.0.0: RSU port 5555, RTA port 5556 (|m| = 100 B, dT = 2000 ms)
+[17:56:07.937] SRV | ready. Waiting for the vehicle (Ctrl-C to stop).
+
+====================================================================================================
+ stopped. Un-SignCryption verdicts {}; RTA operations {}; ledger height 2; errors 0; power events 0
+====================================================================================================
+summary written to results/testbed_mac/servers_20261212T122607Z_summary.json

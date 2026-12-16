@@ -1,0 +1,10 @@
+[baseline_prims] host=linux-armv7l-armhf32 FULL: warm-up 100, 5 runs x 1000 iterations; python 3.11.2
+  modexp_1024_e256             modulus_bits=1024 exponent_bits=256 modulus_sha256=2882268dd687f306 prices= median   3.322 ms  p95   3.379 ms  (n=5000)
+  modexp_2048_e256             modulus_bits=2048 exponent_bits=256 modulus_sha256=7713c20cef465f96 prices= median  12.995 ms  p95  13.158 ms  (n=5000)
+  modexp_3072_e256             modulus_bits=3072 exponent_bits=256 modulus_sha256=1ef3d8432a2885f8 prices=Eexc median  27.045 ms  p95  27.389 ms  (n=5000)
+  modexp_1024_full             modulus_bits=1024 exponent_bits=1024 modulus_sha256=2882268dd687f306 prices= median  12.624 ms  p95  12.765 ms  (n=5000)
+  pairing                      library=py_arkworks_bls12381 curve=BLS12-381 prices=Ebpc median  54.344 ms  p95  54.914 ms  (n=5000)
+  bls_g1_mul                   library=py_arkworks_bls12381 curve=BLS12-381 prices= median  10.510 ms  p95  11.144 ms  (n=5000)
+  gt_mul                       library=py_arkworks_bls12381 curve=BLS12-381 prices= median  193.56 us  p95  203.95 us  (n=5000)
+  gt_exp_py                    library=py_arkworks_bls12381 curve=BLS12-381 exponent_bits=256 prices= median  71.969 ms  p95  74.580 ms  (n=5000)
+wrote results/pi_run_20261212T175231Z/attempt_600MHz/raw/baseline_prims_linux-armv7l-armhf32_20261212T175526Z.csv

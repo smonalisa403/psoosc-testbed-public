@@ -1,0 +1,193 @@
+{
+  "timestamp_utc": "2026-12-08T08:41:51+00:00",
+  "cpu_model": "Apple M2",
+  "cores_logical": 8,
+  "cores_physical": 8,
+  "ram_bytes": 8589934592,
+  "os": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "system": "Darwin",
+  "kernel": "24.6.0",
+  "machine": "arm64",
+  "python": "3.13.3",
+  "python_implementation": "CPython",
+  "libraries": {
+    "pycryptodome": "4.7.0",
+    "gmpy2": "2.3.2",
+    "psoosc": "0.1.0"
+  },
+  "git": {
+    "commit": "894d950b1b6ea0dbc2f4b3b3e150c5f1ef8b42ad",
+    "dirty": false
+  },
+  "cpufreq": {},
+  "power": {
+    "source": "AC Power",
+    "low_power_mode": "0"
+  },
+  "args": {
+    "quick": false,
+    "host": "darwin-arm64",
+    "out": null,
+    "only": null,
+    "parts": [
+      "timing",
+      "rates",
+      "impostor"
+    ],
+    "sweeps": [
+      "p_noise"
+    ],
+    "impostors": [
+      "other_puf_device"
+    ],
+    "trials": 1000,
+    "impostor_trials": 10000,
+    "seed": 2539450613877347952
+  },
+  "bench": "msk",
+  "host_label": "darwin-arm64",
+  "quick": false,
+  "methodology": {
+    "timer": "time.perf_counter_ns",
+    "gc_disabled_in_timed_loops": true,
+    "warmup": 100,
+    "runs": 5,
+    "iters": 1000,
+    "iterations_per_row": [
+      {
+        "name": "W_gen",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "template_enrol",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "FGen_bio",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "PUF_enroll",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "FGen_puf",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "H1_H2_protect",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "protect_total",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "bio_read",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "template_read",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "FRep_bio",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "FRep_bio_worst",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "PUF",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "FRep_puf",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "FRep_puf_worst",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "H1_H2_recover",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "recover_total",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      }
+    ]
+  },
+  "timer_overhead_ns": 41.0,
+  "started_utc": "2026-12-08T08:41:19+00:00",
+  "throttled_before": null,
+  "throttled_after": null,
+  "csv": "msk_darwin-arm64_20261208T084119Z.csv",
+  "only": null,
+  "seed": 2539450613877347952,
+  "emulation": {
+    "d": 128,
+    "template_bits": 256,
+    "sigma_default": 0.1,
+    "p_noise_default": 0.03,
+    "puf_enroll_votes": 11,
+    "bch": {
+      "m": 9,
+      "n_full": 511,
+      "k_full": 295,
+      "n": 256,
+      "k": 40,
+      "t": 26
+    }
+  }
+}

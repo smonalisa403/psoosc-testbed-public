@@ -1,0 +1,55 @@
+===============================================================================
+PS-OOSC testbed — vehicle OBU (Raspberry Pi)  [--demo evidence mode]
+git commit : 091b99960241362b26187c84de4b5cb02b69c763 (clean)
+date (UTC) : 2026-12-13T17:26:57+00:00
+host       : Linux aarch64, 32-bit Python 3.11.2
+config     : sha256=76dfca469a9c0abe  D6 mode: optimized
+scheme     : curve P-256, ΔT = 2 s, |m| = 100 B
+TESTBED: local SQLite ledger replaces the consortium blockchain;
+         PUF and biometric are emulated in software.
+Times UTC. Secrets never printed; fp = first 8 hex of SHA-256.
+===============================================================================
+17:26:57.269  OBU  TCP 192.168.0.101 -> 192.168.0.100 (RSU :5555, RTA :5556)
+17:26:57.723  OBU  <- HELLO: Sigma, RSU pk 521d5b506beab08e..
+17:26:57.723  OBU     clock offset laptop - Pi +22.5 ms (limit 500 ms)
+--- IV-B Registration ---------------------------------------------------------
+17:26:57.800  OBU  RG1 x_v <-R Zq*, X_v = x_v.P                       4.7434 ms
+17:26:57.800  OBU      PID = RID xor H3(x_v.P_pub) = cf373863392790b8..
+17:26:57.800  OBU  -> RG1 (PID, X_v) to RTA: 54 B
+17:26:57.823  OBU  <- RG2 (R_v, mu_v): 78 B; round trip              23.0372 ms
+17:26:57.823  OBU     of which RTA (msk recovery + issue)            14.4358 ms
+17:26:57.829  OBU  RG3 mu_v.P == R_v + h_v.P_pub holds                5.5314 ms
+17:26:57.967  OBU  IV-F on ledger: leaf 0, block #3; RTT            138.5028 ms
+17:26:57.967  OBU  registration RG1-RG3 (without ledger)             33.3120 ms
+--- IV-C Off-SignCryption / IV-D On-SignCryption ------------------------------
+17:26:57.978  OBU  Off-Sign token (M_v, L_v, l_v) for this RSU        8.7616 ms
+17:26:57.978  OBU  message m ready: 100 B, fp 287a21b1
+17:26:57.978  OBU  On-Sign delta, alpha, beta -> gamma                0.1784 ms
+17:26:57.978  OBU  encode gamma (PID, delta, beta, M_v, Ts): 189 B    0.2945 ms
+17:26:57.978  OBU  -> gamma sent to RSU: frame 194 B
+17:26:57.984  OBU  <- ACCEPT from RSU: 14 B; round trip               5.5708 ms
+-------------------------------------------------------------------------------
+SESSION COMPLETE  verdict ACCEPT  m fp 287a21b1  gamma 189 B
+  t_offsign     8.7616 ms   Off-Sign (before m exists; not in t_total)
+  t_onsign      0.1784 ms   On-Sign: m ready -> gamma
+  t_encode      0.2945 ms   gamma -> bytes
+  t_network     2.4059 ms   round trip - t_rsu (Wi-Fi, TCP)
+  t_rsu         3.1649 ms   RSU decode + Un-Sign (from reply)
+  t_total       6.0437 ms   m ready -> verdict received
+-------------------------------------------------------------------------------
+--- Attacks (must be rejected) ------------------------------------------------
+17:26:57.990  OBU  -> tampered gamma: 1 bit of delta flipped
+17:26:57.994  OBU  <- INVALID (US3 fails, US4); round trip            4.4731 ms
+17:26:57.994  OBU  -> replay of the accepted gamma within ΔT
+17:26:57.998  OBU  <- REPLAY (D8 cache); round trip                   3.3491 ms
+--- IV-F Revocation -----------------------------------------------------------
+17:26:58.002  OBU  RTA revoked PID cf373863392790b8..: block #4       3.4067 ms
+17:26:58.144  OBU  next gamma -> REVOKED; round trip                137.6358 ms
+--- IV-F Trace (conditional anonymity) ----------------------------------------
+17:26:58.152  OBU  RTA traced PID cf373863392790b8..; round trip      6.8269 ms
+17:26:58.152  OBU     RID fp e324922d vs own RID fp e324922d: MATCH
+===============================================================================
+DEMO PASSED: accepted; tampered, replay, revoked rejected; traced
+Console values are for the figure only; paper numbers come from
+bench/ raw CSVs via analysis/.
+===============================================================================

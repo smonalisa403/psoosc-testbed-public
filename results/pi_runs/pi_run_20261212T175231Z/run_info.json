@@ -1,0 +1,60 @@
+{
+  "mac_ip": "192.168.0.102",
+  "quick": "no",
+  "link": "wifi-5GHz",
+  "wifi_channel": "channel 36 (5180 MHz), width: 80 MHz, center1: 5210 MHz",
+  "clock_requested": "600",
+  "clock_decision": "fixed 600 MHz requested with --clock",
+  "steps": "bench_baseline_prims only (--baseline-prims-only)",
+  "is_pi": "1",
+  "wifi_power_save_before": "on",
+  "wifi_power_save_during": "off",
+  "started_utc": "20261212T175231Z",
+  "finished_utc": "20261212T183451Z",
+  "attempts": {
+    "attempt_600MHz": {
+      "path": "attempt_600MHz",
+      "steps": [
+        {
+          "step": "bench_baseline_prims",
+          "exit": "0",
+          "start_utc": "2026-12-12T17:55:25Z",
+          "end_utc": "2026-12-12T18:34:50Z"
+        }
+      ],
+      "throttle": {
+        "samples": 2278,
+        "first_utc": "2026-12-12T17:55:25.666Z",
+        "last_utc": "2026-12-12T18:34:50.010Z",
+        "throttled_first": "0xe0000",
+        "throttled_last": "0xe0000",
+        "current_bits_seen": "0x0",
+        "sticky_bits_newly_set": "0x0",
+        "throttled": false,
+        "under_voltage": false,
+        "temp_c_max": 72.5,
+        "temp_c_min": 64.2,
+        "arm_hz_min": 600117184,
+        "arm_hz_max": 600169920,
+        "first_events": []
+      },
+      "raw_files": [
+        "baseline_prims_linux-armv7l-armhf32_20261212T175526Z.csv"
+      ]
+    }
+  },
+  "system": {
+    "BUNDLE_INFO.json": "{\n  \"created_utc\": \"2026-12-12T17:34:29+00:00\",\n  \"git\": {\n    \"commit\": \"a2cb161c1fce2485e87b2e3c13f3cf89865fd8ad\",\n    \"dirty\": false\n  },\n  \"target\": \"Raspbian bookworm armhf (32-bit), CPython 3.11; gmpy2 from Debian (python3-gmpy2)\",\n  \"wheels\": {\n    \"iniconfig-2.3.1-py3-none-any.whl\": \"9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7\",\n    \"numpy-2.4.6-cp311-cp311-linux_armv7l.whl\": \"a74f04fb7f02e62d9d2f3c9758a5dab22ebefda6f87d6c703b9f968b06485fbb\",\n    \"packaging-26.4-py3-none-any.whl\": \"81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2\",\n    \"pluggy-1.7.0-py3-none-any.whl\": \"7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec\",\n    \"py_arkworks_bls12381-0.5.0-cp311-cp311-linux_armv7l.whl\": \"8c2c9428a60d2f299b9debaea4f9f137466b65308aaf3751bfc49f41bb52a47f\",\n    \"pycryptodome-4.7.0-cp39-abi3-linux_armv7l.whl\": \"55d567441631c80c0a2e060695b43b052adc323a9f590e645b525b578fece27e\",\n    \"pygments-2.21.0-py3-none-any.whl\": \"2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9\",\n    \"pytest-9.2.0-py3-none-any.whl\": \"07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588\"\n  }\n}\n",
+    "check_end.txt": "== 2026-12-12T18:34:51Z\ntemperature:   temp=65.2'C\nget_throttled: throttled=0xe0000   (0x0 = never throttled since boot)\narm clock:     frequency(48)=600117184\ncpu0: governor=performance cur=600000 kHz min=600000 max=600000 kHz\ncpu1: governor=performance cur=600000 kHz min=600000 max=600000 kHz\ncpu2: governor=performance cur=600000 kHz min=600000 max=600000 kHz\ncpu3: governor=performance cur=600000 kHz min=600000 max=600000 kHz\nwlan0:  SSID: <redacted>; freq: 5180; tx bitrate: 433.3 MBit/s;\nwlan0 Power save: off\n",
+    "check_start.txt": "== 2026-12-12T17:52:35Z\ntemperature:   temp=67.2'C\nget_throttled: throttled=0xe0000   (0x0 = never throttled since boot)\narm clock:     frequency(48)=1500345728\ncpu0: governor=performance cur=1500000 kHz min=600000 max=1500000 kHz\ncpu1: governor=performance cur=1500000 kHz min=600000 max=1500000 kHz\ncpu2: governor=performance cur=1500000 kHz min=600000 max=1500000 kHz\ncpu3: governor=performance cur=1500000 kHz min=600000 max=1500000 kHz\nwlan0:  SSID: <redacted>; freq: 5180; tx bitrate: 433.3 MBit/s;\nwlan0 Power save: off\n",
+    "gmpy2_source.txt": "apt\n",
+    "libraries.json": "{\n  \"gmpy2\": {\n    \"distribution\": \"gmpy2\",\n    \"pinned\": \"2.3.2\",\n    \"version\": \"2.1.2\",\n    \"file\": \"/usr/lib/python3/dist-packages/gmpy2/__init__.py\",\n    \"source\": \"debian-apt\",\n    \"module_version\": \"2.1.2\",\n    \"mp_version\": \"GMP 6.2.1\",\n    \"mpfr_version\": \"MPFR 4.2.0\",\n    \"mpc_version\": \"MPC 1.3.1\",\n    \"differs_from_pin\": true\n  },\n  \"pycryptodome\": {\n    \"distribution\": \"pycryptodome\",\n    \"pinned\": \"4.7.0\",\n    \"version\": \"4.7.0\",\n    \"file\": \"/home/user/ps-oosc-pi/.venv/lib/python3.11/site-packages/Crypto/__init__.py\",\n    \"source\": \"pip\",\n    \"differs_from_pin\": false\n  },\n  \"numpy\": {\n    \"distribution\": \"numpy\",\n    \"pinned\": \"2.4.6\",\n    \"version\": \"2.4.6\",\n    \"file\": \"/home/user/ps-oosc-pi/.venv/lib/python3.11/site-packages/numpy/__init__.py\",\n    \"source\": \"pip\",\n    \"differs_from_pin\": false\n  },\n  \"py_arkworks_bls12381\": {\n    \"distribution\": \"py_arkworks_bls12381\",\n    \"pinned\": \"0.5.0\",\n    \"version\": \"0.5.0\",\n    \"file\": \"/home/user/ps-oosc-pi/.venv/lib/python3.11/site-packages/py_arkworks_bls12381/__init__.py\",\n    \"source\": \"pip\",\n    \"differs_from_pin\": false\n  }\n}\n",
+    "model.txt": "Raspberry Pi 4 Model B Rev 1.2\u0000",
+    "os-release.txt": "PRETTY_NAME=\"Raspbian GNU/Linux 12 (bookworm)\"\nNAME=\"Raspbian GNU/Linux\"\nVERSION_ID=\"12\"\nVERSION=\"12 (bookworm)\"\nVERSION_CODENAME=bookworm\nID=raspbian\nID_LIKE=debian\nHOME_URL=\"http://www.raspbian.org/\"\nSUPPORT_URL=\"http://www.raspbian.org/RaspbianForums\"\nBUG_REPORT_URL=\"http://www.raspbian.org/RaspbianBugs\"\n",
+    "pip_freeze.txt": "asgiref==3.6.0\nastroid==2.14.2\nasttokens==2.2.1\nattrs==22.2.0\nav==10.0.0\nBabel==2.10.3\nbeautifulsoup4==4.11.2\nblinker==1.5\ncertifi==2022.9.24\nchardet==5.1.0\ncharset-normalizer==3.0.1\nclick==8.1.3\ncolorama==0.4.6\ncolorzero==2.0\ncryptography==38.0.4\ncupshelpers==1.0\ndbus-python==1.3.2\ndill==0.3.6\ndistro==1.8.0\ndocutils==0.19\nFlask==2.2.2\ngmpy2==2.1.2\ngpiozero==2.0.1\nhtml5lib==1.1\nidna==3.3\nimportlib-metadata==4.12.0\niniconfig==2.3.1\nisort==5.6.4\nitsdangerous==2.1.2\njedi==0.18.2\nJinja2==3.1.2\njsonpointer==2.3\njsonschema==4.10.3\nlazy-object-proxy==1.9.0\nlgpio==0.2.2.0\nlibarchive-c==2.9\nlibevdev==0.5\nlogilab-common==1.9.8\nlxml==4.9.2\nMarkupSafe==2.1.2\nmccabe==0.7.0\nmeson==1.0.1\nmore-itertools==8.10.0\nmypy==1.0.1\nmypy-extensions==0.4.3\nnumpy==2.4.6\noauthlib==3.2.2\nolefile==0.46\npackaging==26.4\nparso==0.8.3\npexpect==4.8.0\npgzero==1.2\npicamera2==0.3.22\npidng==4.0.9\npiexif==1.1.3\npigpio==1.78\nPillow==9.4.0\nplatformdirs==2.6.0\npluggy==1.7.0\npsutil==5.9.4\nptyprocess==0.7.0\npy==1.11.0\npy_arkworks_bls12381==0.5.0\npycairo==1.20.1\npycryptodome==4.7.0\npycryptodomex==3.11.0\npycups==2.0.1\npygame==2.1.2\nPygments==2.21.0\nPyGObject==3.42.2\npyinotify==0.9.6\nPyJWT==2.6.0\npylint==2.16.2\nPyOpenGL==3.1.6\npyOpenSSL==23.0.0\nPyQt5==5.15.9\nPyQt5-sip==12.11.1\npyrsistent==0.18.1\npyserial==3.5\npysmbc==1.0.23\npytest==9.2.0\npython-apt==2.6.0\npython-dotenv==0.21.0\npython-prctl==1.8.1\npytz==2022.7.1\npyudev==0.24.0\nPyYAML==6.0\nreportlab==3.6.12\nrequests==2.28.1\nrequests-oauthlib==1.3.0\nresponses==0.18.0\nrfc3987==1.3.8\nroman==3.3\nrpi-lgpio==0.6\nRTIMULib==7.2.1\nSend2Trash==1.8.1b0\nsense-hat==2.6.0\nsimplejpeg==1.6.6\nsimplejson==3.18.3\nsix==1.16.0\nsmbus2==0.4.2\nsoupsieve==2.3.2\nspidev==3.5\nssh-import-id==5.10\nthonny==4.1.4\ntoml==0.10.2\ntomlkit==0.11.7\ntqdm==4.64.1\ntwython==3.8.2\ntypes-aiofiles==22.1\ntypes-annoy==1.17\ntypes-appdirs==1.4\ntypes-aws-xray-sdk==2.10\ntypes-babel==2.11\ntypes-backports.ssl-match-hostname==3.7\ntypes-beautifulsoup4==4.11\ntypes-bleach==5.0\ntypes-boto==2.49\ntypes-braintree==4.17\ntypes-cachetools==5.2\ntypes-caldav==0.10\ntypes-certifi==2021.10.8\ntypes-cffi==1.15\ntypes-chardet==5.0\ntypes-chevron==0.14\ntypes-click-spinner==0.1\ntypes-colorama==0.4\ntypes-commonmark==0.9\ntypes-console-menu==0.7\ntypes-contextvars==2.4\ntypes-croniter==1.3\ntypes-cryptography==3.3\ntypes-D3DShot==0.1\ntypes-dateparser==1.1\ntypes-DateTimeRange==1.2\ntypes-decorator==5.1\ntypes-Deprecated==1.2\ntypes-dj-database-url==1.0\ntypes-docopt==0.6\ntypes-docutils==0.19\ntypes-editdistance==0.6\ntypes-emoji==2.1\ntypes-entrypoints==0.4\ntypes-first==2.0\ntypes-flake8-2020==1.7\ntypes-flake8-bugbear==22.10.27\ntypes-flake8-builtins==2.0\ntypes-flake8-docstrings==1.6\ntypes-flake8-plugin-utils==1.3\ntypes-flake8-rst-docstrings==0.2\ntypes-flake8-simplify==0.19\ntypes-flake8-typing-imports==1.14\ntypes-Flask-Cors==3.0\ntypes-Flask-SQLAlchemy==2.5\ntypes-fpdf2==2.5\ntypes-gdb==12.1\ntypes-google-cloud-ndb==1.11\ntypes-hdbcli==2.14\ntypes-html5lib==1.1\ntypes-httplib2==0.21\ntypes-humanfriendly==10.0\ntypes-invoke==1.7\ntypes-JACK-Client==0.5\ntypes-jmespath==1.0\ntypes-jsonschema==4.17\ntypes-keyboard==0.13\ntypes-ldap3==2.9\ntypes-Markdown==3.4\ntypes-mock==4.0\ntypes-mypy-extensions==0.4\ntypes-mysqlclient==2.1\ntypes-oauthlib==3.2\ntypes-openpyxl==3.0\ntypes-opentracing==2.4\ntypes-paho-mqtt==1.6\ntypes-paramiko==2.11\ntypes-parsimonious==0.10\ntypes-passlib==1.7\ntypes-passpy==1.0\ntypes-peewee==3.15\ntypes-pep8-naming==0.13\ntypes-Pillow==9.3\ntypes-playsound==1.3\ntypes-polib==1.1\ntypes-prettytable==3.4\ntypes-protobuf==3.20\ntypes-psutil==5.9\ntypes-psycopg2==2.9\ntypes-pyaudio==0.2\ntypes-PyAutoGUI==0.9\ntypes-pycurl==7.45\ntypes-pyfarmhash==0.3\ntypes-pyflakes==2.5\ntypes-Pygments==2.13\ntypes-pyinstaller==5.6\ntypes-PyMySQL==1.0\ntypes-pynput==1.7\ntypes-pyOpenSSL==22.1\ntypes-pyRFC3339==1.1\ntypes-PyScreeze==0.1\ntypes-pysftp==0.2\ntypes-pytest-lazy-fixture==0.6\ntypes-python-crontab==2.6\ntypes-python-dateutil==2.8\ntypes-python-gflags==3.1\ntypes-python-jose==3.3\ntypes-python-nmap==0.7\ntypes-python-slugify==6.1\ntypes-pytz==2022.6\ntypes-pyvmomi==7.0\ntypes-pywin32==304\ntypes-PyYAML==6.0\ntypes-redis==4.3\ntypes-regex==2022.10.31\ntypes-requests==2.28\ntypes-retry==0.9\ntypes-Send2Trash==1.8\ntypes-setuptools==65.5\ntypes-simplejson==3.17\ntypes-singledispatch==3.7\ntypes-six==1.16\ntypes-slumber==0.7\ntypes-SQLAlchemy==1.4.43\ntypes-stdlib-list==0.8\ntypes-stripe==3.5\ntypes-tabulate==0.9\ntypes-termcolor==1.1\ntypes-toml==0.10\ntypes-toposort==1.7\ntypes-tqdm==4.64\ntypes-tree-sitter==0.20\ntypes-tree-sitter-languages==1.5\ntypes-ttkthemes==3.2\ntypes-typed-ast==1.5\ntypes-tzlocal==4.2\ntypes-ujson==5.5\ntypes-urllib3==1.26\ntypes-vobject==0.9\ntypes-waitress==2.1\ntypes-whatthepatch==1.0\ntypes-xmltodict==0.13\ntypes-xxhash==3.0\ntypes-zxcvbn==4.4\ntyping_extensions==4.4.0\nuritemplate==4.1.1\nurllib3==1.26.12\nv4l2-python3==0.3.5\nwebcolors==1.11.1\nwebencodings==0.5.1\nWerkzeug==2.2.2\nwrapt==1.14.1\nzipp==1.0.0\n",
+    "pytest.log": "........................................................................ [ 35%]\n........................................................................ [ 71%]\n.........................................................                [100%]\n201 passed in 168.62s (0:02:48)\n",
+    "uname.txt": "Linux pi-obu 6.6.51+rpt-rpi-v8 #1 SMP PREEMPT Debian 1:6.6.51-1+rpt3 (2024-10-08) aarch64 GNU/Linux\n",
+    "wifi_info.txt": "Interface wlan0\n\tifindex 3\n\twdev 0x1\n\taddr <redacted>\n\tssid <redacted>\n\ttype managed\n\twiphy 0\n\tchannel 36 (5180 MHz), width: 80 MHz, center1: 5210 MHz\n\ttxpower 31.00 dBm\n",
+    "wifi_link.txt": "Connected to <redacted> (on wlan0)\n\tSSID: <redacted>\n\tfreq: 5180\n\tRX: 41380 bytes (352 packets)\n\tTX: 20437 bytes (237 packets)\n\tsignal: -40 dBm\n\trx bitrate: 390.0 MBit/s\n\ttx bitrate: 433.3 MBit/s\n\n\tbss flags:\t\n\tdtim period:\t1\n\tbeacon int:\t100\n"
+  }
+}

@@ -1,0 +1,8 @@
+message,direction,msg_len,measured_bytes,paper_fields,paper_bytes
+"RG1 request (PID, X_v)",vehicle → RTA,100,49,ID+G,93
+"RG2 response (R_v, μ_v)",RTA → vehicle,100,65,G+Zq,109
+"RG4 request (X_rsu, ID_rsu)",RSU → RTA,100,49,G+ID,93
+"RG4 response (R_rsu, μ_rsu)",RTA → RSU,100,65,G+Zq,109
+"γ = (PID, δ, β, M_v, Ts)",vehicle → RSU,100,189,ID+m+Zq+G+T,241
+"γ = (PID, δ, β, M_v, Ts)",vehicle → RSU,50,139,ID+m+Zq+G+T,191
+"γ = (PID, δ, β, M_v, Ts)",vehicle → RSU,200,289,ID+m+Zq+G+T,341

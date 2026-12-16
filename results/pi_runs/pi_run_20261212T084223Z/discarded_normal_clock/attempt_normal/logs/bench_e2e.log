@@ -1,0 +1,21 @@
+[e2e] host=linux-aarch64 FULL: warm-up 100, 5 runs x 1000 iterations; python 3.11.2
+  server 192.168.0.100:5555, modes ['faithful', 'optimized'], 5000 back-to-back + 1000 after 500 ms idle, warm-up 100
+[faithful] PID=69126b83631fd8097ee0de7246c47550 registered; clock offset +152.5 ms; 6100 offline tokens in 49.9 s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/ps-oosc-pi/bench/bench_e2e.py", line 155, in <module>
+    main()
+  File "/home/user/ps-oosc-pi/bench/bench_e2e.py", line 125, in main
+    samples, verdicts = run_scenario(c, msgs, idle_s)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/ps-oosc-pi/bench/bench_e2e.py", line 79, in run_scenario
+    rtype, reply = p.recv_msg(sock)
+                   ^^^^^^^^^^^^^^^^
+  File "/home/user/ps-oosc-pi/net/protocol.py", line 70, in recv_msg
+    length, mtype = HEADER.unpack(_recv_exactly(sock, HEADER.size))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/ps-oosc-pi/net/protocol.py", line 61, in _recv_exactly
+    chunk = sock.recv(n - len(buf))
+            ^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: timed out

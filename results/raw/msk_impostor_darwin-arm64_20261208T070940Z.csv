@@ -1,0 +1,4 @@
+impostor,trials,accepted,acceptance_rate,ci95_hi,fail_bio,fail_puf,fail_ch
+other_person_same_token,10000,0,0.0,0.00038399837067659573,10000,0,0
+revoked_token,10000,0,0.0,0.00038399837067659573,10000,0,0
+other_puf_device,10000,0,0.0,0.00038399837067659573,0,10000,0

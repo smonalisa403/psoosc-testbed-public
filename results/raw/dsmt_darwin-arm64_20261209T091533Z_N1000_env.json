@@ -1,0 +1,175 @@
+{
+  "timestamp_utc": "2026-12-09T09:16:27+00:00",
+  "cpu_model": "Apple M2",
+  "cores_logical": 8,
+  "cores_physical": 8,
+  "ram_bytes": 8589934592,
+  "os": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "system": "Darwin",
+  "kernel": "24.6.0",
+  "machine": "arm64",
+  "python": "3.13.3",
+  "python_implementation": "CPython",
+  "libraries": {
+    "pycryptodome": "4.7.0",
+    "gmpy2": "2.3.2",
+    "psoosc": "0.1.0"
+  },
+  "git": {
+    "commit": "337dd4bbfb047d8aeeff73b830a0e23c4e51c590",
+    "dirty": false
+  },
+  "cpufreq": {},
+  "power": {
+    "source": "AC Power",
+    "low_power_mode": "0"
+  },
+  "args": {
+    "quick": false,
+    "host": "darwin-arm64",
+    "out": null,
+    "require_ac": true,
+    "only": null,
+    "N": null,
+    "cache_mb": 64,
+    "keep": null,
+    "resume": true
+  },
+  "bench": "dsmt",
+  "host_label": "darwin-arm64",
+  "quick": false,
+  "methodology": {
+    "timer": "time.perf_counter_ns",
+    "gc_disabled_in_timed_loops": true,
+    "warmup": "varies",
+    "runs": "varies",
+    "iters": "varies",
+    "iterations_per_row": [
+      {
+        "name": "register",
+        "N": 1000,
+        "sqlite_cache_mb": 64,
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "dsmt_insert",
+        "N": 1000,
+        "sqlite_cache_mb": 64,
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "block_append",
+        "N": 1000,
+        "sqlite_cache_mb": 64,
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "proof_gen",
+        "N": 1000,
+        "sqlite_cache_mb": 64,
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "proof_verify",
+        "N": 1000,
+        "sqlite_cache_mb": 64,
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "revoke_1",
+        "N": 1000,
+        "sqlite_cache_mb": 64,
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "revoke_3",
+        "N": 1000,
+        "sqlite_cache_mb": 64,
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "lookup_uncached",
+        "N": 1000,
+        "sqlite_cache_mb": 64,
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "lookup_cached",
+        "N": 1000,
+        "sqlite_cache_mb": 64,
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "chain_verify_links",
+        "N": 1000,
+        "sqlite_cache_mb": 64,
+        "warmup": 1,
+        "runs": 5,
+        "iters": 1,
+        "inner": 1
+      },
+      {
+        "name": "chain_verify_replay",
+        "N": 1000,
+        "sqlite_cache_mb": 64,
+        "warmup": 1,
+        "runs": 5,
+        "iters": 1,
+        "inner": 1
+      }
+    ]
+  },
+  "timer_overhead_ns": 41.0,
+  "started_utc": "2026-12-09T09:15:33+00:00",
+  "throttled_before": null,
+  "throttled_after": null,
+  "csv": "dsmt_darwin-arm64_20261209T091533Z_N1000.csv",
+  "only": null,
+  "require_ac": true,
+  "power_remeasured": [],
+  "power_wait_s": 0.0,
+  "dsmt_depth": 32,
+  "ledger_backend": "SQLite file, WAL, synchronous=NORMAL; RTA index in a separate SQLite file",
+  "sqlite_cache": "64 MB per connection (PRAGMA cache_size=-65536)",
+  "population": "filler pseudonyms through RTA.register_pseudonym in transactions of 20000 blocks; leaves 0..299 = 100 vehicles x 3 pseudonyms, others 1 per vehicle",
+  "iterations_rule": "100 warm-up + 5 x 1000; chain_verify_*: 1 warm-up + 5 x 1",
+  "rollback": "register, dsmt_insert, block_append, revoke_* are undone after every sample (untimed); root and height are checked after each undo",
+  "sizes": [
+    1000,
+    10000,
+    100000,
+    1000000
+  ],
+  "sqlite_cache_mb": 64,
+  "output": "one dsmt + one dsmt_sizes file per size, written as soon as the size is finished",
+  "resumed_sizes": {},
+  "size_N": 1000,
+  "population_seconds": 0.1
+}

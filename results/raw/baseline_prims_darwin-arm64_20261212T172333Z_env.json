@@ -1,0 +1,168 @@
+{
+  "timestamp_utc": "2026-12-12T17:24:43+00:00",
+  "cpu_model": "Apple M2",
+  "cores_logical": 8,
+  "cores_physical": 8,
+  "ram_bytes": 8589934592,
+  "os": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "system": "Darwin",
+  "kernel": "24.6.0",
+  "machine": "arm64",
+  "python": "3.13.3",
+  "python_implementation": "CPython",
+  "platform_bits": {
+    "python_bits": 64,
+    "kernel_machine": "arm64",
+    "kernel_bits": 64,
+    "kernel_release": "24.6.0"
+  },
+  "host_label_rule": "darwin-arm64",
+  "wifi": null,
+  "libraries": {
+    "pycryptodome": "4.7.0",
+    "gmpy2": "2.3.2",
+    "numpy": "2.4.6",
+    "psoosc": "0.1.0"
+  },
+  "library_details": {
+    "gmpy2": {
+      "distribution": "gmpy2",
+      "pinned": "2.3.2",
+      "version": "2.3.2",
+      "file": "/Users/user/Documents/ps-oosc-testbed/.venv/lib/python3.13/site-packages/gmpy2/__init__.py",
+      "source": "pip",
+      "module_version": "2.3.2",
+      "mp_version": "GMP 6.3.0",
+      "mpfr_version": "MPFR 4.2.2",
+      "mpc_version": "MPC 1.4.1",
+      "differs_from_pin": false
+    },
+    "pycryptodome": {
+      "distribution": "pycryptodome",
+      "pinned": "4.7.0",
+      "version": "4.7.0",
+      "file": "/Users/user/Documents/ps-oosc-testbed/.venv/lib/python3.13/site-packages/Crypto/__init__.py",
+      "source": "pip",
+      "differs_from_pin": false
+    },
+    "numpy": {
+      "distribution": "numpy",
+      "pinned": "2.4.6",
+      "version": "2.4.6",
+      "file": "/Users/user/Documents/ps-oosc-testbed/.venv/lib/python3.13/site-packages/numpy/__init__.py",
+      "source": "pip",
+      "differs_from_pin": false
+    },
+    "py_arkworks_bls12381": {
+      "distribution": "py_arkworks_bls12381",
+      "pinned": "0.5.0",
+      "version": "0.5.0",
+      "file": "/Users/user/Documents/ps-oosc-testbed/.venv/lib/python3.13/site-packages/py_arkworks_bls12381/__init__.py",
+      "source": "pip",
+      "differs_from_pin": false
+    }
+  },
+  "git": {
+    "commit": "90e0bc8526a481a5a8835e6ad854d3ce0838f9eb",
+    "dirty": true,
+    "diff_vs_commit_sha256": "494b121ef907f2d26169a5d0151df20707d0b1a4753a3b03a381c38f7ecf1b39",
+    "diff_files": [
+      "yproject.toml"
+    ]
+  },
+  "cpufreq": {},
+  "power": {
+    "source": "AC Power",
+    "low_power_mode": "0"
+  },
+  "args": {
+    "quick": false,
+    "host": "darwin-arm64",
+    "out": null,
+    "require_ac": true,
+    "only": null
+  },
+  "bench": "baseline_prims",
+  "host_label": "darwin-arm64",
+  "quick": false,
+  "methodology": {
+    "timer": "time.perf_counter_ns",
+    "gc_disabled_in_timed_loops": true,
+    "warmup": 100,
+    "runs": 5,
+    "iters": 1000,
+    "iterations_per_row": [
+      {
+        "name": "modexp_1024_e256",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "modexp_2048_e256",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "modexp_3072_e256",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "modexp_1024_full",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "pairing",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "bls_g1_mul",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "gt_mul",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "gt_exp_py",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      }
+    ]
+  },
+  "timer_overhead_ns": 41.0,
+  "started_utc": "2026-12-12T17:23:33+00:00",
+  "throttled_before": null,
+  "throttled_after": null,
+  "csv": "baseline_prims_darwin-arm64_20261212T172333Z.csv",
+  "only": null,
+  "require_ac": true,
+  "power_remeasured": [],
+  "power_wait_s": 0.0,
+  "pricing": {
+    "Ebpc": "pairing",
+    "Eexc": "modexp_3072_e256",
+    "seed": 20261212,
+    "note": "Esmc, Eepac, Ehc, Emmc, Einvc are priced from bench_primitives (mul, point_add, H1, mul_mod, inv)"
+  }
+}

@@ -1,0 +1,12 @@
+Connected to <redacted> (on wlan0)
+	SSID: <redacted>
+	freq: 5180
+	RX: 87787 bytes (627 packets)
+	TX: 38357 bytes (469 packets)
+	signal: -18 dBm
+	rx bitrate: 292.5 MBit/s
+	tx bitrate: 433.3 MBit/s
+
+	bss flags:	
+	dtim period:	1
+	beacon int:	100

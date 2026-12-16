@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+.pytest_cache/
+.DS_Store
+.[c]laude/
+[C]LAUDE.md
+results/quick/
+dist/

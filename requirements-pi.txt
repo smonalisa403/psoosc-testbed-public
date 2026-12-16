@@ -1,0 +1,13 @@
+# Raspberry Pi (vehicle OBU): runtime + tests, exact pins (same versions as the laptop's .venv).
+# Installed by scripts/pi_setup.sh (needs internet). On the 32-bit Raspbian (armhf) gmpy2 is NOT installed
+# from this pin: there is no armv7l wheel, so Debian's python3-gmpy2 is used (or gmpy2 is built from source),
+# and its version is recorded in every env.json. The others come from the bundled piwheels armv7l wheels.
+pycryptodome==4.7.0
+gmpy2==2.3.2
+numpy==2.4.6
+py_arkworks_bls12381==0.5.0
+pytest==9.2.0
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+Pygments==2.21.0

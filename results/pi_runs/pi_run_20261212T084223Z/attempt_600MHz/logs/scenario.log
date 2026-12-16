@@ -1,0 +1,39 @@
+====================================================================================================
+ PS-OOSC testbed - vehicle OBU (aarch64, Python 3.11.2)   2026-12-12T16:56:22+05:30
+ laptop 192.168.0.100: RSU port 5555, RTA port 5556   D6 mode: optimized
+====================================================================================================
+[OBU] HELLO     Sigma received: P-256, P_pub, |m| = 100 B, dT = 2000 ms; RSU ID_rsu = 8d31781d7ed765f4..
+[OBU] clock     offset laptop - Pi = -164.5 ms (HELLO round trip 365.0 ms)
+--- IV-B Registration ------------------------------------------------------------------------------
+[OBU] RG1       x_v <-R Zq*, X_v = x_v.P, PID = RID xor H3(x_v.P_pub); PID = 1b977ee15cb83ce946cb13b5e4fddd1f    11.4162 ms
+[OBU] RG2       (PID, X_v) 49 B -> RTA -> (R_v, mu_v) 65 B; round trip (RTA 7.1645 ms)   125.6816 ms
+[OBU] RG3       mu_v.P == R_v + h_v.P_pub holds; sk = (x_v, mu_v), pk = (R_v, X_v)        13.5841 ms
+[OBU] IV-F      pseudonym registered: DSMT leaf 1052, block #1057, root 0cce4309809f4c3e.. (RTA 3.2616 ms)   287.0676 ms
+[OBU] total     registration RG1-RG3 (without the ledger write)                          150.6818 ms
+--- IV-C Off-SignCryption (before the messages exist) ----------------------------------------------
+[OBU] Off-Sign  12 tokens (M_v, L_v, l_v) for RSU 8d31781d7ed765f4..; per token           12.4783 ms
+--- IV-D On-SignCryption -> IV-E Un-SignCryption at the RSU ----------------------------------------
+[OBU] msg  1    On-Sign 0.4306 ms | gamma 189 B | RSU 10.4102 ms | -> ACCEPT  OK         371.1900 ms
+[OBU] msg  2    On-Sign 0.4065 ms | gamma 189 B | RSU 3.1375 ms | -> ACCEPT  OK           81.6019 ms
+[OBU] msg  3    On-Sign 0.6141 ms | gamma 189 B | RSU 5.6271 ms | -> ACCEPT  OK          625.6290 ms
+[OBU] msg  4    On-Sign 0.3781 ms | gamma 189 B | RSU 5.0419 ms | -> ACCEPT  OK          416.6071 ms
+[OBU] msg  5    On-Sign 0.4232 ms | gamma 189 B | RSU 5.7464 ms | -> ACCEPT  OK           64.7076 ms
+[OBU] msg  6    On-Sign 0.6853 ms | gamma 189 B | RSU 4.1102 ms | -> ACCEPT  OK           29.5363 ms
+[OBU] msg  7    On-Sign 0.3982 ms | gamma 189 B | RSU 5.5449 ms | -> ACCEPT  OK         1231.0783 ms
+[OBU] msg  8    On-Sign 0.4141 ms | gamma 189 B | RSU 5.7235 ms | -> ACCEPT  OK           38.3670 ms
+[OBU] msg  9    On-Sign 0.3364 ms | gamma 189 B | RSU 5.8150 ms | -> ACCEPT  OK          389.6295 ms
+[OBU] msg 10    On-Sign 0.3459 ms | gamma 189 B | RSU 3.3742 ms | -> ACCEPT  OK           50.9648 ms
+[OBU] result    10/10 messages accepted
+--- Attack 1: tampered ciphertext (one bit of delta flipped in transit) ----------------------------
+[OBU] tamper    RSU: INVALID (US3 fails, US4 isolates it) RSU 5.5894 ms OK               390.9945 ms
+--- Attack 2: replay of the last accepted ciphertext (within dT) -----------------------------------
+[OBU] replay    RSU: REPLAY ((PID, Ts, beta) already seen, D8) RSU 1.5815 ms OK          641.3299 ms
+--- IV-F Revocation by the RTA ---------------------------------------------------------------------
+[OBU] revoke    RTA revoked PID 1b977ee15cb83ce9..: leaves -> H("0"), new block #1058, root 07d6f8111da56a87.. (RTA 2.3950 ms)    15.2990 ms
+[OBU] msg       next message after revocation: RSU: REVOKED RSU 2.0107 ms OK             913.5599 ms
+--- IV-F Trace (conditional anonymity) by the RTA --------------------------------------------------
+[OBU] trace     RTA: RID = PID xor H3(s.X_v) = 4a8e466c9953d5028c37bf5e12fca6d7 (RTA 3.9091 ms)   273.0342 ms
+[OBU] check     this vehicle's RID          = 4a8e466c9953d5028c37bf5e12fca6d7  MATCH OK
+====================================================================================================
+ SCENARIO PASSED: 10 accepted, tampered rejected, replay rejected, revoked vehicle rejected, identity traced
+====================================================================================================

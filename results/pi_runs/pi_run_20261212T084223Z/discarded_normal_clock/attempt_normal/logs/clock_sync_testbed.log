@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/ps-oosc-pi/scripts/clock_sync.py", line 122, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/user/ps-oosc-pi/scripts/clock_sync.py", line 104, in main
+    after = measure(a.server, a.port, a.samples)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/ps-oosc-pi/scripts/clock_sync.py", line 50, in measure
+    rtype, reply = p.recv_msg(sock)
+                   ^^^^^^^^^^^^^^^^
+  File "/home/user/ps-oosc-pi/net/protocol.py", line 70, in recv_msg
+    length, mtype = HEADER.unpack(_recv_exactly(sock, HEADER.size))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/ps-oosc-pi/net/protocol.py", line 61, in _recv_exactly
+    chunk = sock.recv(n - len(buf))
+            ^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: timed out
+[clock] offset laptop - this machine: -22.335 ms (best round trip 3.643 ms of 50)

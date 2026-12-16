@@ -1,0 +1,30 @@
+{
+  "gmpy2": {
+    "distribution": "gmpy2",
+    "pinned": "2.3.2",
+    "version": "2.1.2",
+    "file": "/usr/lib/python3/dist-packages/gmpy2/__init__.py",
+    "source": "debian-apt",
+    "module_version": "2.1.2",
+    "mp_version": "GMP 6.2.1",
+    "mpfr_version": "MPFR 4.2.0",
+    "mpc_version": "MPC 1.3.1",
+    "differs_from_pin": true
+  },
+  "pycryptodome": {
+    "distribution": "pycryptodome",
+    "pinned": "4.7.0",
+    "version": "4.7.0",
+    "file": "/home/user/ps-oosc-pi/.venv/lib/python3.11/site-packages/Crypto/__init__.py",
+    "source": "pip",
+    "differs_from_pin": false
+  },
+  "numpy": {
+    "distribution": "numpy",
+    "pinned": "2.4.6",
+    "version": "2.4.6",
+    "file": "/home/user/ps-oosc-pi/.venv/lib/python3.11/site-packages/numpy/__init__.py",
+    "source": "pip",
+    "differs_from_pin": false
+  }
+}

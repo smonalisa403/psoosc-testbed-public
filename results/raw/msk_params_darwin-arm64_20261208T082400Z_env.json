@@ -1,0 +1,42 @@
+{
+  "timestamp_utc": "2026-12-08T08:24:00+00:00",
+  "cpu_model": "Apple M2",
+  "cores_logical": 8,
+  "cores_physical": 8,
+  "ram_bytes": 8589934592,
+  "os": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "system": "Darwin",
+  "kernel": "24.6.0",
+  "machine": "arm64",
+  "python": "3.13.3",
+  "python_implementation": "CPython",
+  "libraries": {
+    "pycryptodome": "4.7.0",
+    "gmpy2": "2.3.2",
+    "psoosc": "0.1.0"
+  },
+  "git": {
+    "commit": "fceefdb11cc70b1d9889a7753f179648f556f7ee",
+    "dirty": true,
+    "diff_vs_commit_sha256": "1e9f797c19d330740d49acc2b6b890b9478737d12d74e5895c606e9da66c92fb",
+    "diff_files": [
+      "analysis/make_tables.py",
+      "nalysis/common.py",
+      "results/tables/phases.md",
+      "results/tables/phases.tex",
+      "tests/test_analysis_units.py"
+    ]
+  },
+  "cpufreq": {},
+  "power": {
+    "source": "AC Power",
+    "low_power_mode": "0"
+  },
+  "args": {
+    "host": "darwin-arm64",
+    "quick": false
+  },
+  "bench": "msk_params",
+  "host_label": "darwin-arm64",
+  "csv": "msk_params_darwin-arm64_20261208T082400Z.csv"
+}

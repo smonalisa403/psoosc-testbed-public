@@ -1,0 +1,72 @@
+===============================================================================
+PS-OOSC testbed — RTA + RSU (laptop)  [--demo evidence mode]
+git commit : e9f1d65ad5427daf84272ededebb8363d1bf5042 (clean)
+date (UTC) : 2026-12-13T17:25:54+00:00
+host       : Darwin arm64, 64-bit Python 3.13.3
+config     : sha256=76dfca469a9c0abe
+scheme     : curve P-256, ΔT = 2 s, |m| = 100 B
+TESTBED: local SQLite ledger replaces the consortium blockchain;
+         PUF and biometric are emulated in software.
+Times UTC. Secrets never printed; fp = first 8 hex of SHA-256.
+===============================================================================
+17:25:54.553  RTA  IV-A Setup: s <-R Zq*, P_pub = s.P                36.3765 ms
+17:25:54.553  RTA    s sealed by biometric + PUF (FGen, PUF, FGen)
+17:25:54.553  RTA    s, T_TA deleted; kept P_pub, tau_TA, B_TA, ch_TA, D_TA
+17:25:54.554  RSU  RG4 faithful RSU a90adf8c74c65748.. on ledger      0.9673 ms
+17:25:54.555  RSU  RG4 optimized RSU 521d5b506beab08e.. on ledger     0.7708 ms
+17:25:54.606  SRV  listening on 192.168.0.100: RSU :5555, RTA :5556
+17:25:54.606  SRV  waiting for the vehicle (Ctrl-C to stop)
+--- vehicle session -----------------------------------------------------------
+17:26:57.490  RSU  vehicle 192.168.0.101:41026 connected (HELLO)
+17:26:57.491  RSU  -> Sigma, RSU pk 521d5b506beab08e.., optimized
+--- IV-B Registration ---------------------------------------------------------
+17:26:57.805  RTA  <- RG1 (PID, X_v) from 192.168.0.101: 54 B
+17:26:57.805  RTA     PID cf373863392790b8..
+17:26:57.815  RTA  RG2 msk recovered: bio' + PUF, ch_TA ok            9.9166 ms
+17:26:57.820  RTA  RG2 RID = PID xor H3(s.X_v); (R_v, mu_v)           4.5193 ms
+17:26:57.820  RTA  -> (R_v, mu_v) 78 B; RG2 total                    14.4358 ms
+17:26:57.962  RTA  <- IV-F Register (PID, X_v, R_v): 87 B
+17:26:57.963  RTA  IV-F DSMT leaf 0, block #3 appended                1.4313 ms
+17:26:57.963  RTA     root fe1d29eabbe34a74..
+--- IV-E Un-SignCryption (RSU) ------------------------------------------------
+17:26:57.980  RSU  <- gamma #1 from 192.168.0.101: 194 B (gamma 189 B)
+17:26:57.981  RSU  pre-checks: Ts fresh, no replay, PID on ledger     1.4775 ms
+17:26:57.982  RSU  US1 L_v = (mu_rsu + x_rsu)^-1 . M_v                0.4786 ms
+17:26:57.982  RSU  US2 m = delta xor H5(L_v), alpha = H6(..)          0.2182 ms
+17:26:57.983  RSU  US3 beta.P == sum(..) + L_v holds                  0.9671 ms
+17:26:57.983  RSU  ACCEPT, m fp 287a21b1; PID cf373863392790b8..
+17:26:57.983  RSU  -> verdict 14 B; RSU processing                    3.3502 ms
+17:26:57.991  RSU  <- gamma #2 from 192.168.0.101: 194 B (gamma 189 B)
+17:26:57.992  RSU  pre-checks: Ts fresh, no replay, PID on ledger     0.4181 ms
+17:26:57.992  RSU  US1 L_v = (mu_rsu + x_rsu)^-1 . M_v                0.4210 ms
+17:26:57.992  RSU  US2 m = delta xor H5(L_v), alpha = H6(..)          0.2145 ms
+17:26:57.993  RSU  US3 beta.P == sum(..) + L_v FAILS                  0.9699 ms
+17:26:57.993  RSU  US4 isolates 1 invalid gamma (n = 1)               0.0255 ms
+17:26:57.993  RSU  REJECT (invalid); PID cf373863392790b8..
+17:26:57.993  RSU  -> verdict 14 B; RSU processing                    2.1482 ms
+17:26:57.996  RSU  <- gamma #3 from 192.168.0.101: 194 B (gamma 189 B)
+17:26:57.996  RSU  pre-check: (PID, Ts, beta) seen within ΔT (D8)     0.3797 ms
+17:26:57.996  RSU  REJECT (replay); PID cf373863392790b8..
+17:26:57.996  RSU  -> verdict 14 B; RSU processing                    0.4406 ms
+--- IV-F Revocation (RTA) -----------------------------------------------------
+17:26:57.999  RTA  <- REVOKE PID cf373863392790b8..
+17:26:58.000  RTA  IV-F leaves -> H("0"), block #4 appended           0.3351 ms
+17:26:58.000  RTA     root 4e2143119f1696a7.., vehicle revoked
+--- IV-E Un-SignCryption (RSU) ------------------------------------------------
+17:26:58.140  RSU  <- gamma #4 from 192.168.0.101: 194 B (gamma 189 B)
+17:26:58.142  RSU  pre-check: PID revoked (leaf = H("0"))             2.0759 ms
+17:26:58.142  RSU  REJECT (revoked); PID cf373863392790b8..
+17:26:58.143  RSU  -> verdict 14 B; RSU processing                    2.3170 ms
+--- IV-F Trace (RTA) ----------------------------------------------------------
+17:26:58.146  RTA  <- TRACE PID cf373863392790b8..
+17:26:58.149  RTA  Trace msk recovered: bio' + PUF, ch_TA ok          2.6169 ms
+17:26:58.150  RTA  Trace RID = PID xor H3(s.X_v), fp e324922d         4.1453 ms
+-------------------------------------------------------------------------------
+17:26:58.154  RSU  session end 192.168.0.101:41026
+17:26:58.154  RSU    1 ACCEPT; REJECT: 1 invalid, 1 replay, 1 revoked
+17:26:58.154  RTA    ledger height 4
+===============================================================================
+Waiting for the next vehicle (Ctrl-C to stop).
+Console values are for the figure only; paper numbers come from
+bench/ raw CSVs via analysis/.
+===============================================================================

@@ -1,0 +1,148 @@
+{
+  "timestamp_utc": "2026-12-08T06:40:46+00:00",
+  "cpu_model": "Apple M2",
+  "cores_logical": 8,
+  "cores_physical": 8,
+  "ram_bytes": 8589934592,
+  "os": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "system": "Darwin",
+  "kernel": "24.6.0",
+  "machine": "arm64",
+  "python": "3.13.3",
+  "python_implementation": "CPython",
+  "libraries": {
+    "pycryptodome": "4.7.0",
+    "gmpy2": "2.3.2",
+    "psoosc": "0.1.0"
+  },
+  "git": {
+    "commit": "c2c14c74ffde76c54796d63a79135b4a713a08fc",
+    "dirty": false
+  },
+  "cpufreq": {},
+  "power": {
+    "source": "AC Power",
+    "low_power_mode": "0"
+  },
+  "args": {
+    "quick": false,
+    "host": "darwin-arm64",
+    "out": null,
+    "only": [
+      "RG3",
+      "RG4_RTA",
+      "RG4_check",
+      "OffSign",
+      "OnSign"
+    ],
+    "msg_len": 100,
+    "modes": [
+      "faithful",
+      "optimized"
+    ]
+  },
+  "bench": "phases",
+  "host_label": "darwin-arm64",
+  "quick": false,
+  "methodology": {
+    "timer": "time.perf_counter_ns",
+    "gc_disabled_in_timed_loops": true,
+    "warmup": 100,
+    "runs": 5,
+    "iters": 1000,
+    "iterations_per_row": [
+      {
+        "name": "RG3",
+        "mode": "faithful",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "RG4_RTA",
+        "mode": "faithful",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "RG4_check",
+        "mode": "faithful",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "OffSign",
+        "mode": "faithful",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "OnSign",
+        "mode": "faithful",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "RG3",
+        "mode": "optimized",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "RG4_RTA",
+        "mode": "optimized",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "RG4_check",
+        "mode": "optimized",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "OffSign",
+        "mode": "optimized",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "OnSign",
+        "mode": "optimized",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      }
+    ]
+  },
+  "timer_overhead_ns": 42.0,
+  "started_utc": "2026-12-08T06:40:25+00:00",
+  "throttled_before": null,
+  "throttled_after": null,
+  "csv": "phases_darwin-arm64_20261208T064025Z.csv",
+  "only": [
+    "OffSign",
+    "OnSign",
+    "RG3",
+    "RG4_RTA",
+    "RG4_check"
+  ]
+}

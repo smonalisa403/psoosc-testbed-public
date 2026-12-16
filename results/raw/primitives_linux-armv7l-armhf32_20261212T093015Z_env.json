@@ -1,0 +1,312 @@
+{
+  "timestamp_utc": "2026-12-12T09:43:34+00:00",
+  "cpu_model": "Raspberry Pi 4 Model B Rev 1.2",
+  "cores_logical": 4,
+  "cores_physical": 4,
+  "ram_bytes": 3976183808,
+  "os": "Linux-6.6.51+rpt-rpi-v8-aarch64-with-glibc2.36",
+  "system": "Linux",
+  "kernel": "6.6.51+rpt-rpi-v8",
+  "machine": "aarch64",
+  "python": "3.11.2",
+  "python_implementation": "CPython",
+  "libraries": {
+    "pycryptodome": "4.7.0",
+    "gmpy2": "2.1.2",
+    "numpy": "2.4.6",
+    "psoosc": null
+  },
+  "library_details": {
+    "gmpy2": {
+      "distribution": "gmpy2",
+      "pinned": "2.3.2",
+      "version": "2.1.2",
+      "file": "/usr/lib/python3/dist-packages/gmpy2/__init__.py",
+      "source": "debian-apt",
+      "module_version": "2.1.2",
+      "mp_version": "GMP 6.2.1",
+      "mpfr_version": "MPFR 4.2.0",
+      "mpc_version": "MPC 1.3.1",
+      "differs_from_pin": true
+    },
+    "pycryptodome": {
+      "distribution": "pycryptodome",
+      "pinned": "4.7.0",
+      "version": "4.7.0",
+      "file": "/home/user/ps-oosc-pi/.venv/lib/python3.11/site-packages/Crypto/__init__.py",
+      "source": "pip",
+      "differs_from_pin": false
+    },
+    "numpy": {
+      "distribution": "numpy",
+      "pinned": "2.4.6",
+      "version": "2.4.6",
+      "file": "/home/user/ps-oosc-pi/.venv/lib/python3.11/site-packages/numpy/__init__.py",
+      "source": "pip",
+      "differs_from_pin": false
+    }
+  },
+  "git": {
+    "commit": "35d9940e1def9bddc7caa4199a620b7766ae9609",
+    "dirty": false,
+    "source": "BUNDLE_INFO.json",
+    "bundle_created_utc": "2026-12-12T06:58:47+00:00"
+  },
+  "cpufreq": {
+    "governor": "performance",
+    "cur_khz": "600000",
+    "min_khz": "600000",
+    "max_khz": "600000"
+  },
+  "power": {
+    "vcgencmd_arm_clock": "frequency(48)=600169920",
+    "vcgencmd_throttled": "throttled=0xe0000",
+    "vcgencmd_temp": "temp=71.5'C"
+  },
+  "args": {
+    "quick": false,
+    "host": "linux-armv7l-armhf32",
+    "out": "/home/user/ps-oosc-pi/results/pi_run_20261212T084223Z/attempt_600MHz/raw",
+    "require_ac": false,
+    "only": null,
+    "msg_len": 100
+  },
+  "bench": "primitives",
+  "host_label": "linux-armv7l-armhf32",
+  "quick": false,
+  "methodology": {
+    "timer": "time.perf_counter_ns",
+    "gc_disabled_in_timed_loops": true,
+    "warmup": 100,
+    "runs": 5,
+    "iters": 1000,
+    "iterations_per_row": [
+      {
+        "name": "mul_G",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "mul",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "point_add",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "point_add_inf",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "point_eq",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "compress",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "decompress",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "mul_mod",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 100
+      },
+      {
+        "name": "add_mod",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 100
+      },
+      {
+        "name": "inv",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "H1",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "H2",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "H3",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "H4",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "H5",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "H5_enc",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "H6",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "xor",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 10
+      },
+      {
+        "name": "cat_6fields",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 10
+      },
+      {
+        "name": "ct_new",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 10
+      },
+      {
+        "name": "ct_encode",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "ct_decode",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "msk_enroll",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "msk_reproduce",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "protect_msk",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "recover_msk",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      }
+    ]
+  },
+  "timer_overhead_ns": 2240.0,
+  "started_utc": "2026-12-12T09:30:15+00:00",
+  "throttled_before": "throttled=0xe0000",
+  "throttled_after": "throttled=0xe0000",
+  "csv": "primitives_linux-armv7l-armhf32_20261212T093015Z.csv",
+  "only": null,
+  "require_ac": false,
+  "power_remeasured": [],
+  "power_wait_s": 0.0,
+  "platform_bits": {
+    "python_bits": 32,
+    "kernel_machine": "aarch64",
+    "kernel_bits": 64,
+    "kernel_release": "6.6.51+rpt-rpi-v8",
+    "userland_arch": "armhf",
+    "source": "derived after the run (not measured by this run's env_report)",
+    "evidence": [
+      "results/pi_runs/pi_run_20261212T084223Z/system/uname.txt: kernel 6.6.51+rpt-rpi-v8 aarch64 (64-bit kernel)",
+      "results/pi_runs/pi_run_20261212T084223Z/system/os-release.txt: Raspbian GNU/Linux 12 (bookworm); Raspbian is armhf-only",
+      "results/pi_runs/pi_run_20261212T084223Z/system/BUNDLE_INFO.json: linux_armv7l wheels (pycryptodome, numpy) installed in .venv and imported by this run; pip installs linux_armv7l wheels only on a 32-bit interpreter",
+      "library_details: gmpy2 from Debian apt (python3-gmpy2, armhf) in /usr/lib/python3/dist-packages"
+    ]
+  },
+  "wifi": {
+    "source": "derived after the run from results/pi_runs/pi_run_20261212T084223Z/system/wifi_link.txt and check_start/check_end.txt",
+    "band": "2.4GHz",
+    "channel": 11,
+    "freq_mhz": 2462,
+    "signal": "-29 dBm",
+    "tx_bitrate": "5.5 MBit/s at start, 7.2 MBit/s at end",
+    "power_save": "off",
+    "note": "this benchmark does not use the network"
+  },
+  "relabel": {
+    "date": "2026-12-12",
+    "old_host_label": "linux-aarch64",
+    "new_host_label": "linux-armv7l-armhf32",
+    "old_files": [
+      "primitives_linux-aarch64_20261212T093015Z.csv",
+      "primitives_linux-aarch64_20261212T093015Z_samples.csv.gz",
+      "primitives_linux-aarch64_20261212T093015Z_env.json"
+    ],
+    "reason": "platform.machine() reports the 64-bit rpi-v8 kernel (aarch64); the Python userland that ran the benchmark is 32-bit armhf. Data unchanged; the originals with the old names are kept in results/pi_runs/pi_run_20261212T084223Z/attempt_600MHz/raw/."
+  }
+}

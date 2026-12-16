@@ -1,0 +1,87 @@
+{
+  "env": {
+    "timestamp_utc": "2026-12-12T12:10:37+00:00",
+    "cpu_model": "Apple M2",
+    "cores_logical": 8,
+    "cores_physical": 8,
+    "ram_bytes": 8589934592,
+    "os": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+    "system": "Darwin",
+    "kernel": "24.6.0",
+    "machine": "arm64",
+    "python": "3.13.3",
+    "python_implementation": "CPython",
+    "libraries": {
+      "pycryptodome": "4.7.0",
+      "gmpy2": "2.3.2",
+      "numpy": "2.4.6",
+      "psoosc": "0.1.0"
+    },
+    "library_details": {
+      "gmpy2": {
+        "distribution": "gmpy2",
+        "pinned": "2.3.2",
+        "version": "2.3.2",
+        "file": "/Users/user/Documents/ps-oosc-testbed/.venv/lib/python3.13/site-packages/gmpy2/__init__.py",
+        "source": "pip",
+        "module_version": "2.3.2",
+        "mp_version": "GMP 6.3.0",
+        "mpfr_version": "MPFR 4.2.2",
+        "mpc_version": "MPC 1.4.1",
+        "differs_from_pin": false
+      },
+      "pycryptodome": {
+        "distribution": "pycryptodome",
+        "pinned": "4.7.0",
+        "version": "4.7.0",
+        "file": "/Users/user/Documents/ps-oosc-testbed/.venv/lib/python3.13/site-packages/Crypto/__init__.py",
+        "source": "pip",
+        "differs_from_pin": false
+      },
+      "numpy": {
+        "distribution": "numpy",
+        "pinned": "2.4.6",
+        "version": "2.4.6",
+        "file": "/Users/user/Documents/ps-oosc-testbed/.venv/lib/python3.13/site-packages/numpy/__init__.py",
+        "source": "pip",
+        "differs_from_pin": false
+      }
+    },
+    "git": {
+      "commit": "35d9940e1def9bddc7caa4199a620b7766ae9609",
+      "dirty": false
+    },
+    "cpufreq": {},
+    "power": {
+      "source": "AC Power",
+      "low_power_mode": "0"
+    },
+    "args": {
+      "role": "mac_servers",
+      "msg_len": 100,
+      "delta_T_ms": 2000,
+      "rsu_port": 5555,
+      "rta_port": 5556
+    }
+  },
+  "started": "2026-12-12T13:24:05+05:30",
+  "on_ac_power": true,
+  "power_events_since_start": [],
+  "verdicts": {
+    "accept": 13839,
+    "invalid": 3,
+    "replay": 3,
+    "revoked": 3,
+    "stale": 45
+  },
+  "rta_operations": {
+    "RG2": 1055,
+    "Register": 1053,
+    "Revoke": 3,
+    "Trace": 3
+  },
+  "errors": 0,
+  "connections": 46,
+  "setup_ns": 40404083,
+  "ledger_height": 1058
+}

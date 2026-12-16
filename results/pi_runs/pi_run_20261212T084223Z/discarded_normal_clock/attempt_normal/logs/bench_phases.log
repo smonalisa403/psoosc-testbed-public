@@ -1,0 +1,39 @@
+[phases] host=linux-aarch64 FULL: warm-up 100, 5 runs x 1000 iterations; python 3.11.2
+ mode = faithful, directory = ledger
+  Setup                        mode=faithful mode_dependent=0 directory=ledger median   3.608 ms  p95   3.956 ms  (n=5000)
+  RG1                          mode=faithful mode_dependent=0 directory=ledger median   4.358 ms  p95   4.907 ms  (n=5000)
+  RG2                          mode=faithful mode_dependent=0 directory=ledger median   9.827 ms  p95  11.044 ms  (n=5000)
+  RG3                          mode=faithful mode_dependent=1 directory=ledger median   4.911 ms  p95   5.469 ms  (n=5000)
+  RG4_req                      mode=faithful mode_dependent=0 directory=ledger median  655.16 us  p95  702.17 us  (n=5000)
+  RG4_RTA                      mode=faithful mode_dependent=0 directory=ledger median   5.248 ms  p95   6.135 ms  (n=5000)
+  RG4_check                    mode=faithful mode_dependent=1 directory=ledger median   4.923 ms  p95   5.462 ms  (n=5000)
+  OffSign                      mode=faithful mode_dependent=1 directory=ledger median   8.142 ms  p95   8.556 ms  (n=5000)
+  OnSign                       mode=faithful mode_dependent=1 directory=ledger median   1.037 ms  p95   1.065 ms  (n=5000)
+  UnSign_single                mode=faithful mode_dependent=1 directory=ledger median  12.264 ms  p95  12.450 ms  (n=5000)
+  UnSign_single_cold           mode=faithful mode_dependent=1 directory=ledger median  15.776 ms  p95  16.067 ms  (n=5000)
+  Verify_indiv                 mode=faithful mode_dependent=1 directory=ledger median  12.246 ms  p95  12.452 ms  (n=5000)
+  Trace                        mode=faithful mode_dependent=0 directory=ledger median  10.042 ms  p95  19.980 ms  (n=5000)
+ mode = optimized, directory = ledger
+  Setup                        mode=optimized mode_dependent=0 directory=ledger median   4.041 ms  p95   8.234 ms  (n=5000)
+  RG1                          mode=optimized mode_dependent=0 directory=ledger median   4.408 ms  p95   4.751 ms  (n=5000)
+  RG2                          mode=optimized mode_dependent=0 directory=ledger median  10.855 ms  p95  20.744 ms  (n=5000)
+  RG3                          mode=optimized mode_dependent=1 directory=ledger median   5.605 ms  p95   6.123 ms  (n=5000)
+  RG4_req                      mode=optimized mode_dependent=0 directory=ledger median  676.68 us  p95  711.46 us  (n=5000)
+  RG4_RTA                      mode=optimized mode_dependent=0 directory=ledger median   5.732 ms  p95  11.153 ms  (n=5000)
+  RG4_check                    mode=optimized mode_dependent=1 directory=ledger median   5.101 ms  p95   5.561 ms  (n=5000)
+  OffSign                      mode=optimized mode_dependent=1 directory=ledger median   4.442 ms  p95   4.771 ms  (n=5000)
+  OnSign                       mode=optimized mode_dependent=1 directory=ledger median   59.04 us  p95   62.17 us  (n=5000)
+  UnSign_single                mode=optimized mode_dependent=1 directory=ledger median  12.255 ms  p95  12.516 ms  (n=5000)
+  UnSign_single_cold           mode=optimized mode_dependent=1 directory=ledger median  15.790 ms  p95  16.142 ms  (n=5000)
+  Verify_indiv                 mode=optimized mode_dependent=1 directory=ledger median  12.245 ms  p95  12.437 ms  (n=5000)
+  Trace                        mode=optimized mode_dependent=0 directory=ledger median  10.426 ms  p95  21.031 ms  (n=5000)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/ps-oosc-pi/bench/bench_phases.py", line 246, in <module>
+    main()
+  File "/home/user/ps-oosc-pi/bench/bench_phases.py", line 242, in main
+    rec.write()
+  File "/home/user/ps-oosc-pi/bench/common.py", line 315, in write
+    raise ThrottledError(f"throttling detected: before={self.throttled_before} after={after}; "
+bench.common.ThrottledError: throttling detected: before=throttled=0x80008 after=throttled=0xe0008; run discarded

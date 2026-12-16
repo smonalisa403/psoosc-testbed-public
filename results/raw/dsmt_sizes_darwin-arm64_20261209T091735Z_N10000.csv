@@ -1,0 +1,11 @@
+kind,N,sqlite_cache_mb,bytes,min,max,samples,leaves,blocks,per_pseudonym,vehicles,depth
+proof_full,10000,64,1029,,,,,,,,
+proof_compressed,10000,64,445.608,393,457,1000,,,,,
+block_register,10000,64,241,,,,,,,,
+block_revoke_1,10000,64,171,,,,1,,,,
+block_revoke_3,10000,64,219,,,,3,,,,
+block_rsu,10000,64,235,,,,,,,,
+ledger_disk,10000,64,3989504,,,,,10000,398.9504,,
+rta_index_disk,10000,64,2691072,,,,,,,9800,
+dsmt_nodes,10000,64,640736,,,,,,,,32
+population_seconds_cumulative,10000,64,1.328,,,,,,,,

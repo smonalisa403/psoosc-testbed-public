@@ -1,0 +1,164 @@
+{
+  "timestamp_utc": "2026-12-08T10:01:13+00:00",
+  "cpu_model": "Apple M2",
+  "cores_logical": 8,
+  "cores_physical": 8,
+  "ram_bytes": 8589934592,
+  "os": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "system": "Darwin",
+  "kernel": "24.6.0",
+  "machine": "arm64",
+  "python": "3.13.3",
+  "python_implementation": "CPython",
+  "libraries": {
+    "pycryptodome": "4.7.0",
+    "gmpy2": "2.3.2",
+    "psoosc": "0.1.0"
+  },
+  "git": {
+    "commit": "73ae85dba9248613b7fc29d1ac0d194878f38e2c",
+    "dirty": false
+  },
+  "cpufreq": {},
+  "power": {
+    "source": "AC Power",
+    "low_power_mode": "0"
+  },
+  "args": {
+    "quick": false,
+    "host": "darwin-arm64",
+    "out": null,
+    "only": [
+      "RG2",
+      "Trace",
+      "UnSign_single",
+      "UnSign_single_cold",
+      "Verify_indiv"
+    ],
+    "msg_len": 100,
+    "modes": [
+      "faithful",
+      "optimized"
+    ],
+    "directory": "ledger"
+  },
+  "bench": "phases",
+  "host_label": "darwin-arm64",
+  "quick": false,
+  "methodology": {
+    "timer": "time.perf_counter_ns",
+    "gc_disabled_in_timed_loops": true,
+    "warmup": 100,
+    "runs": 5,
+    "iters": 1000,
+    "iterations_per_row": [
+      {
+        "name": "RG2",
+        "mode": "faithful",
+        "directory": "ledger",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "UnSign_single",
+        "mode": "faithful",
+        "directory": "ledger",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "UnSign_single_cold",
+        "mode": "faithful",
+        "directory": "ledger",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "Verify_indiv",
+        "mode": "faithful",
+        "directory": "ledger",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "Trace",
+        "mode": "faithful",
+        "directory": "ledger",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "RG2",
+        "mode": "optimized",
+        "directory": "ledger",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "UnSign_single",
+        "mode": "optimized",
+        "directory": "ledger",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "UnSign_single_cold",
+        "mode": "optimized",
+        "directory": "ledger",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "Verify_indiv",
+        "mode": "optimized",
+        "directory": "ledger",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "Trace",
+        "mode": "optimized",
+        "directory": "ledger",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      }
+    ]
+  },
+  "timer_overhead_ns": 41.0,
+  "started_utc": "2026-12-08T10:00:12+00:00",
+  "throttled_before": null,
+  "throttled_after": null,
+  "csv": "phases_darwin-arm64_20261208T100012Z.csv",
+  "only": [
+    "RG2",
+    "Trace",
+    "UnSign_single",
+    "UnSign_single_cold",
+    "Verify_indiv"
+  ],
+  "ledger": {
+    "directory": "ledger",
+    "backend": "SQLite file (WAL, synchronous=NORMAL)",
+    "dsmt_depth": 32
+  }
+}

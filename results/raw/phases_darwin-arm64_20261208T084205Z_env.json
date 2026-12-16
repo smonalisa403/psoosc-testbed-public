@@ -1,0 +1,130 @@
+{
+  "timestamp_utc": "2026-12-08T08:42:37+00:00",
+  "cpu_model": "Apple M2",
+  "cores_logical": 8,
+  "cores_physical": 8,
+  "ram_bytes": 8589934592,
+  "os": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "system": "Darwin",
+  "kernel": "24.6.0",
+  "machine": "arm64",
+  "python": "3.13.3",
+  "python_implementation": "CPython",
+  "libraries": {
+    "pycryptodome": "4.7.0",
+    "gmpy2": "2.3.2",
+    "psoosc": "0.1.0"
+  },
+  "git": {
+    "commit": "894d950b1b6ea0dbc2f4b3b3e150c5f1ef8b42ad",
+    "dirty": false
+  },
+  "cpufreq": {},
+  "power": {
+    "source": "AC Power",
+    "low_power_mode": "0"
+  },
+  "args": {
+    "quick": false,
+    "host": "darwin-arm64",
+    "out": null,
+    "only": [
+      "Setup",
+      "RG2",
+      "RG4_RTA",
+      "Trace"
+    ],
+    "msg_len": 100,
+    "modes": [
+      "faithful",
+      "optimized"
+    ]
+  },
+  "bench": "phases",
+  "host_label": "darwin-arm64",
+  "quick": false,
+  "methodology": {
+    "timer": "time.perf_counter_ns",
+    "gc_disabled_in_timed_loops": true,
+    "warmup": 100,
+    "runs": 5,
+    "iters": 1000,
+    "iterations_per_row": [
+      {
+        "name": "Setup",
+        "mode": "faithful",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "RG2",
+        "mode": "faithful",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "RG4_RTA",
+        "mode": "faithful",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "Trace",
+        "mode": "faithful",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "Setup",
+        "mode": "optimized",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "RG2",
+        "mode": "optimized",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "RG4_RTA",
+        "mode": "optimized",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      },
+      {
+        "name": "Trace",
+        "mode": "optimized",
+        "warmup": 100,
+        "runs": 5,
+        "iters": 1000,
+        "inner": 1
+      }
+    ]
+  },
+  "timer_overhead_ns": 41.0,
+  "started_utc": "2026-12-08T08:42:05+00:00",
+  "throttled_before": null,
+  "throttled_after": null,
+  "csv": "phases_darwin-arm64_20261208T084205Z.csv",
+  "only": [
+    "RG2",
+    "RG4_RTA",
+    "Setup",
+    "Trace"
+  ]
+}

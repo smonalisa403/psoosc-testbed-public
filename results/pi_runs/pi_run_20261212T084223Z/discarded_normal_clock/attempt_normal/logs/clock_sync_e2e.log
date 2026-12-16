@@ -1,0 +1,2 @@
+[clock] cannot reach the laptop at 192.168.0.100:5556: timed out
+        Are the servers running (scripts/mac_start_servers.sh) and both on the router Wi-Fi?

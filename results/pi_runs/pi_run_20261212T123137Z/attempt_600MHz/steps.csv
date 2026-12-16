@@ -1,0 +1,5 @@
+step,exit,start_utc,end_utc
+clock_sync_e2e,0,2026-12-12T12:32:46Z,2026-12-12T12:32:50Z
+bench_e2e,0,2026-12-12T12:32:50Z,2026-12-12T12:58:25Z
+clock_sync_testbed,0,2026-12-12T12:58:25Z,2026-12-12T12:58:29Z
+bench_testbed,0,2026-12-12T12:58:29Z,2026-12-12T13:11:08Z
