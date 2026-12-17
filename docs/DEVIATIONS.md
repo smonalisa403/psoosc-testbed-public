@@ -553,17 +553,21 @@ These affect only how the benchmarks measure, not the scheme. Every CSV records 
   γ = (PID, δ, β, M_v, Ts) contains one group element (M_v) and one scalar (β): `|G| + |Zq| + |m| + |ID| + |T|`,
   which is 241 B under the paper's convention, the same as [14]–[16] (not 94.6% of them). The serialized γ in
   the testbed is 189 B (compressed P-256 point, 8 B Ts).
-- **Wang et al. [26] in Section VI-A.** The text gives the offline phase as `2Esmc + 1Einvc + 3Ehc + 1Ebpc
-  (≈ 13.9659 ms)`; Table V has `2Esmc + 1Einvc + 3Ehc` (4.3049 ms with Table IV), and 13.9659 ms equals Table V's
-  count plus one Ebpc and one Emmc. The total (17.8182 ms) inherits this. For Un-SignCryption the text gives
-  `8.9236n`, dropping Table V's constant `+1Ebpc`. The testbed uses Table V.
+- **Wang et al. [26] in Section VI-A.** Table V and the text agree on the counts: offline `2Esmc + 1Einvc + 3Ehc
+  + 1Ebpc` (the `+1Ebpc` is wrapped onto a second line of the row, in the Offline column) and Un-SignCryption
+  `3nEsmc + nEbpc + 2nEhc` (≈ 8.9236n ms, matches). Only the stated prices disagree: with Table IV the offline
+  phase costs 10.1159 ms, not 13.9659 ms (the difference, 3.85 ms, is one Emmc that the expression does not
+  contain), so the total is 13.9682 ms, not 17.8182 ms. An earlier transcription read the wrapped `+1Ebpc` as a
+  `+1Ebpc` constant of Un-SignCryption and priced the offline phase without the pairing; corrected on
+  2026-12-17 (the tables before the correction are in git history, commit f593be9, the initial public release).
 - **Table IV prices of Emmc and Einvc.** Table IV gives 3.85 ms for a modular multiplication and 2.226 ms for a
   modular inversion, more than a scalar multiplication (1.036 ms). Measured mod q (256-bit), they are 0.0113 ms
   and 0.0249 ms on the Pi, 0.00047 ms and 0.0014 ms on the Mac, i.e. 0.1–0.3% of a scalar multiplication. The
   paper's online-phase advantage over [24]–[27] comes from these two prices: priced with measured primitives
   (`results/tables/comparison_sign`), the online phase of [26] costs less than PS-OOSC's, those of [25] and
-  [27] are of the same order, and [26] has a lower total signcryption cost than PS-OOSC's Table V counts
-  (PS-OOSC's measured optimized mode is below both). The offline/online split, the batch
+  [27] are of the same order. In total signcryption cost, [26] is above PS-OOSC's Table V counts because
+  of its offline pairing (71.6698 ms vs 26.0473 ms on the Pi), and [15] and [16] are just below them (25.8725 ms);
+  PS-OOSC's measured optimized mode (11.1110 ms) is below all of them. The offline/online split, the batch
   Un-SignCryption and the measured end-to-end latency are not affected. Please revise the comparison text
   (Section VI-A, VI-C, Figs. 3–6) with the measured prices.
 

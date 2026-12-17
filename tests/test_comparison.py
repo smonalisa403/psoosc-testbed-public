@@ -11,7 +11,7 @@ from analysis.comparison import CLASSES, cost, load_opcounts, size  # noqa: E402
 SPEC = load_opcounts()
 T4 = {k: v * 1e6 for k, v in SPEC["table_iv_ms"].items()}          # ns
 # Values where the paper's text disagrees with its own Table V (DEVIATIONS.md, notes for the authors).
-KNOWN_PAPER_INCONSISTENCIES = {("wang26", "offline"), ("wang26", "total"), ("wang26", "unsign")}
+KNOWN_PAPER_INCONSISTENCIES = {("wang26", "offline"), ("wang26", "total")}
 
 
 def _schemes():

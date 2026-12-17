@@ -86,11 +86,14 @@ schemes:
 
   - key: wang26
     label: "Wang et al. [26]"
-    # Table V. The text of Section VI-A gives the offline phase as "2Esmc + 1Einvc + 3Ehc + 1Ebpc
-    # (≈ 13.9659 ms)", which matches neither Table V nor its own expression (see DEVIATIONS.md, notes).
-    offline: {Esmc: 2, Einvc: 1, Ehc: 3}
+    # Table V. The "+1Ebpc" on the second line of this row sits in the Offline column (PDF x ≈ 193 pt;
+    # the Un-SignCryption column starts at x ≈ 425 pt), so the offline phase is 2Esmc + 1Einvc + 3Ehc + 1Ebpc,
+    # as in the text of Section VI-A, and Un-SignCryption is 3nEsmc + nEbpc + 2nEhc with no constant.
+    # The text's value "≈ 13.9659 ms" is not the price of that expression (10.1159 ms with Table IV);
+    # see DEVIATIONS.md, notes.
+    offline: {Esmc: 2, Einvc: 1, Ehc: 3, Ebpc: 1}
     online: {Emmc: 1, Ehc: 1}
-    unsign: {Esmc: [3, 0], Ebpc: [1, 1], Ehc: [2, 0]}
+    unsign: {Esmc: [3, 0], Ebpc: [1, 0], Ehc: [2, 0]}
     ciphertext: {G: 1, Zq: 1, m: 2, ID: 1, T: 1}
     paper_stated: {offline: 13.9659, online: 3.8523, total: 17.8182, unsign: [8.9236, 0], ciphertext: 341}
 
